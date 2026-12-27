@@ -1,74 +1,97 @@
-# Offset Shadow テックアイコン
+# Offset Shadow Tech Icons
 
-白い角丸タイルの背後にカテゴリ色のオフセットシャドウを置いた、ツール非依存のテックアイコン集です。単体 SVG はラベルなしの正方形タイルなので、Excalidraw 以外の Figma / draw.io / Miro / PowerPoint / Googleスライド / GitHub でもフォント環境に左右されず描けます。あわせて、アイコンを囲む構成図用のコンテナ枠も収録しています。
+[日本語版 README](./README.ja.md)
 
-![全アイコンのプレビュー](./previews/all.png)
+A tool-agnostic set of tech icons. Each icon sits on a white rounded tile with a category-colored offset shadow behind it. Standalone SVGs are unlabeled square tiles, so they render the same in Figma, draw.io, Miro, PowerPoint, Google Slides, and GitHub as they do in Excalidraw, without depending on local fonts. The pack also includes container frames for grouping icons in architecture diagrams.
 
-![構成図用コンテナ枠のプレビュー](./previews/containers.png)
+![Preview of all icons](./previews/all.png)
 
-カタログサイト: [index.html](./index.html)
+![Preview of architecture container frames](./previews/containers.png)
 
-## 収録内容
+**Catalog:** [https://tatemaru.github.io/sketch-tech-icons/](https://tatemaru.github.io/sketch-tech-icons/)  
+You can also open the same catalog from this repository at [index.html](./index.html).
 
-| パス | 内容 |
+## Contents
+
+| Path | Contents |
 | --- | --- |
-| `svg/<category>/<id>.svg` | Offset Shadow 付き単体 SVG（全 377 アイコン） |
-| `svg/containers/<id>.svg` | 構成図用コンテナ枠の単体 SVG（全 14 枠） |
-| `excalidraw/<category>.excalidrawlib` | カテゴリ別 Excalidraw ライブラリ |
-| `excalidraw/containers.excalidrawlib` | コンテナ枠ライブラリ |
-| `excalidraw/all.excalidrawlib` | 全アイコンとコンテナ枠入りライブラリ |
-| `previews/` | カテゴリ別および全体の一覧プレビュー |
-| `manifest.json` | カテゴリ・アイコン・相対パスの一覧 |
-| `index.html` | 検索・カテゴリ絞り込み・SVGコピー／ダウンロードができる静的カタログ |
+| `svg/<category>/<id>.svg` | Standalone Offset Shadow SVG (377 icons) |
+| `svg/containers/<id>.svg` | Standalone architecture container SVG (14 frames) |
+| `excalidraw/<category>.excalidrawlib` | Per-category Excalidraw libraries |
+| [`excalidraw/containers.excalidrawlib`](./excalidraw/containers.excalidrawlib) | Container frame library |
+| [`excalidraw/all.excalidrawlib`](./excalidraw/all.excalidrawlib) | Library with every icon and container frame |
+| `previews/` | Per-category and full contact-sheet previews |
+| `manifest.json` | Categories, icons, and relative paths |
+| [`index.html`](./index.html) | Static catalog with search, category filters, and SVG copy/download |
 
-## カテゴリ
+### Library downloads
 
-| ID | 内容 | 件数 | シャドウ色 |
+- [All icons and containers (`all.excalidrawlib`)](./excalidraw/all.excalidrawlib)
+- [Container frames (`containers.excalidrawlib`)](./excalidraw/containers.excalidrawlib)
+
+Category libraries:
+
+- [General](./excalidraw/general.excalidrawlib) (`general`)
+- [Languages & Frameworks](./excalidraw/languages.excalidrawlib) (`languages`)
+- [Web Servers, Proxies & Messaging](./excalidraw/web-middleware.excalidrawlib) (`web-middleware`)
+- [Databases, Caches & Search](./excalidraw/databases.excalidrawlib) (`databases`)
+- [Containers, CI/CD & Observability](./excalidraw/devops-infra.excalidrawlib) (`devops-infra`)
+- [Cloud Platforms & Core Services](./excalidraw/cloud.excalidrawlib) (`cloud`)
+- [AWS](./excalidraw/aws.excalidrawlib) (`aws`)
+- [Google Cloud](./excalidraw/gcp.excalidrawlib) (`gcp`)
+- [Azure](./excalidraw/azure.excalidrawlib) (`azure`)
+- [Operating Systems](./excalidraw/os.excalidrawlib) (`os`)
+- [SaaS & Tools](./excalidraw/saas-tools.excalidrawlib) (`saas-tools`)
+- [AI / LLM / ML](./excalidraw/ai-ml.excalidrawlib) (`ai-ml`)
+
+## Categories
+
+| ID | Contents | Count | Shadow color |
 | --- | --- | ---: | --- |
-| `general` | 汎用アーキテクチャパーツ | 20 | `#cbd5e1` |
-| `languages` | 言語・フレームワーク | 40 | `#74c0fc` |
-| `web-middleware` | Webサーバー・プロキシ・メッセージング | 32 | `#63e6be` |
-| `databases` | データベース・キャッシュ・検索 | 35 | `#ffc078` |
-| `devops-infra` | コンテナ・CI/CD・オブザーバビリティ | 36 | `#d0bfff` |
-| `cloud` | クラウドプラットフォーム・主要サービス | 12 | `#99e9f2` |
-| `aws` | AWSサービス | 85 | `#ffb4a2` |
-| `gcp` | Google Cloudサービス | 22 | `#c7d2fe` |
-| `azure` | Azureサービス | 22 | `#99f6e4` |
-| `os` | OS・Linuxディストリビューション | 18 | `#d9f99d` |
-| `saas-tools` | SaaS・開発ツール | 19 | `#fecdd3` |
-| `ai-ml` | AI・LLM・機械学習 | 36 | `#f5d0fe` |
+| `general` | General | 20 | `#cbd5e1` |
+| `languages` | Languages & Frameworks | 40 | `#74c0fc` |
+| `web-middleware` | Web Servers, Proxies & Messaging | 32 | `#63e6be` |
+| `databases` | Databases, Caches & Search | 35 | `#ffc078` |
+| `devops-infra` | Containers, CI/CD & Observability | 36 | `#d0bfff` |
+| `cloud` | Cloud Platforms & Core Services | 12 | `#99e9f2` |
+| `aws` | AWS | 85 | `#ffb4a2` |
+| `gcp` | Google Cloud | 22 | `#c7d2fe` |
+| `azure` | Azure | 22 | `#99f6e4` |
+| `os` | Operating Systems | 18 | `#d9f99d` |
+| `saas-tools` | SaaS & Tools | 19 | `#fecdd3` |
+| `ai-ml` | AI / LLM / ML | 36 | `#f5d0fe` |
 | `containers` | Containers | 14 | `#cbd5e1` |
 
-## 使い方
+## Usage
 
 ### Excalidraw
 
-1. [Excalidraw](https://excalidraw.com/) を開く
-2. ライブラリパネルから「ライブラリを読み込む」を選ぶ
-3. `excalidraw/all.excalidrawlib` またはカテゴリ別ファイルを指定する
+1. Open [Excalidraw](https://excalidraw.com/)
+2. In the library panel, choose **Load library**
+3. Select [`excalidraw/all.excalidrawlib`](./excalidraw/all.excalidrawlib) or a category file
 
-読み込んだアイコンは白いタイル、カテゴリ色シャドウ、線画グリフ、ラベルがセットになっています。コンテナ枠は `excalidraw/containers.excalidrawlib` を読み込み、キャンバス上でリサイズして使います。
+Imported icons include the white tile, category-colored shadow, line glyph, and label. Load [`excalidraw/containers.excalidrawlib`](./excalidraw/containers.excalidrawlib) for container frames, then resize them on the canvas.
 
 ### Figma
 
-1. `svg/<category>/<id>.svg` をキャンバスへドラッグ＆ドロップする
-2. 必要なら拡大・縮小する。SVG はベクターのまま編集できます
-3. ラベルが必要な場合は、Figma 側でテキストを別途置く
+1. Drag and drop `svg/<category>/<id>.svg` onto the canvas
+2. Scale as needed. The SVG stays editable as vectors
+3. If you need a label, add a text layer in Figma
 
 ### draw.io / diagrams.net
 
-1. **ファイル → インポート**、またはキャンバスへ SVG をドロップする
-2. 図形として配置し、コネクタでつなぐ
+1. Use **File → Import**, or drop the SVG onto the canvas
+2. Place it as a shape and connect it with connectors
 
 ### Miro
 
-ボードへ SVG ファイルをドロップするか、画像としてアップロードします。
+Drop the SVG file onto the board, or upload it as an image.
 
-### PowerPoint / Googleスライド
+### PowerPoint / Google Slides
 
-1. `svg/<category>/<id>.svg` をスライドへ挿入する
-2. PowerPoint では挿入後に「図形に変換」すると、色やサイズをさらに調整できます
-3. 単体 SVG に文字は含まれないため、スライド側のフォント設定でラベルが崩れることはありません
+1. Insert `svg/<category>/<id>.svg` onto the slide
+2. In PowerPoint, you can use **Convert to Shape** after inserting to adjust color and size further
+3. Standalone SVGs contain no text, so slide font settings will not break labels
 
 ### GitHub / Markdown
 
@@ -78,10 +101,12 @@
 
 ## GitHub Pages
 
-このディレクトリをリポジトリのルート（または `/docs`）として公開すると、`index.html` がカタログサイトになります。リンクはすべて相対パスなので、`https://<user>.github.io/<repo>/` のようなサブパス公開でも動作します。検索欄ではアイコン名・ID・カテゴリに加え、`k8s` や `pg` などの略称でも絞り込めます。検索状態は `?q=` と `?category=` で共有できます。
+Browse the catalog at [https://tatemaru.github.io/sketch-tech-icons/](https://tatemaru.github.io/sketch-tech-icons/).
 
-## ライセンスと帰属
+If you publish this directory as the repository root (or `/docs`), `index.html` becomes the catalog site. Every link is relative, so the catalog also works from a subpath such as `https://<user>.github.io/<repo>/`. Search matches icon names, IDs, and categories, plus aliases such as `k8s` and `pg`. Search state can be shared with `?q=` and `?category=`.
 
-- **[Simple Icons](https://simpleicons.org/)** の SVG データは [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) です。パッケージ自体のライセンスと、各ブランドの商標・ガイドラインは [Simple Icons Disclaimer](https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md) を確認してください。CC0 はブランドロゴの商標権を放棄するものではありません。
-- **[Devicon](https://github.com/devicons/devicon)** 由来の SVG は [MIT License](https://github.com/devicons/devicon/blob/master/LICENSE) です。
-- PHP、Nginx、Apache、MySQL、PostgreSQL、Redis、AWS、Azure などの名称・ロゴは各権利者の商標です。アイコンは識別のための参照用途であり、各ブランドとの提携や推奨を示すものではありません。
+## License and attribution
+
+- SVG data from **[Simple Icons](https://simpleicons.org/)** is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Check the package license and each brand's trademarks and guidelines in the [Simple Icons Disclaimer](https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md). CC0 does not waive trademark rights in brand logos.
+- SVGs derived from **[Devicon](https://github.com/devicons/devicon)** are released under the [MIT License](https://github.com/devicons/devicon/blob/master/LICENSE).
+- Names and logos such as PHP, Nginx, Apache, MySQL, PostgreSQL, Redis, AWS, and Azure are trademarks of their respective owners. The icons are for identification only and do not imply endorsement or affiliation with those brands.
