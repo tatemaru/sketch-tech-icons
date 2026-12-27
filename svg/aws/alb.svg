@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.1" height="78.1" viewBox="0 0 78.1 78.1" fill="none">
+  <rect x="9" y="9" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffb4a2" stroke="#c2410c" stroke-width="1" />
+  <rect x="4" y="4" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M13.55 27.782 L26.882 27.782 L26.882 45.318 L13.55 45.318 L13.55 27.782" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16.673 33.067 L23.759 33.067" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16.673 38.592 L21.837 38.592" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M26.882 36.55 L31.325 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M31.325 29.704 L40.573 29.704 L40.573 43.396 L31.325 43.396 L31.325 29.704" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.573 36.55 L43.816 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M43.816 36.55 L49.581 22.498" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M43.816 36.55 L49.581 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M43.816 36.55 L49.581 50.602" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49.581 17.694 L59.55 17.694 L59.55 25.741 L49.581 25.741 L49.581 17.694" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49.581 32.466 L59.55 32.466 L59.55 40.513 L49.581 40.513 L49.581 32.466" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49.581 47.359 L59.55 47.359 L59.55 55.406 L49.581 55.406 L49.581 47.359" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="208" viewBox="0 0 328 208" fill="none">
+  <rect x="4" y="4" width="320" height="200" rx="32" ry="32" fill="#f1f5f9" stroke="#475569" stroke-width="2" />
+  <rect x="19" y="19" width="28" height="28" rx="7" ry="7" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <rect x="16" y="16" width="28" height="28" rx="7" ry="7" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M22.74 37.538 L22.74 26.809 L30 22.462 L37.26 26.809 L37.26 37.538" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 37.538 L38 37.538" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27.734 31.249 L32.266 31.249 L32.266 37.538 L27.734 37.538 L27.734 31.249" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25.514 29.214 L27.503 29.214 L27.503 31.202 L25.514 31.202 L25.514 29.214" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.497 29.214 L34.486 29.214 L34.486 31.202 L32.497 31.202 L32.497 29.214" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

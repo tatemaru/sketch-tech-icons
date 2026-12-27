@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="208" viewBox="0 0 328 208" fill="none">
+  <rect x="4" y="4" width="320" height="200" rx="32" ry="32" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2" />
+  <rect x="19" y="19" width="28" height="28" rx="7" ry="7" fill="#a5b4fc" stroke="#4338ca" stroke-width="1" />
+  <rect x="16" y="16" width="28" height="28" rx="7" ry="7" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M22 23.85 L38 23.85 L38 36.15 L22 36.15 L22 23.85" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 27.364 L38 27.364" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27.364 30.971 L32.636 30.971 L32.88 30.999 L33.104 31.079 L33.301 31.205 L33.466 31.369 L33.591 31.567 L33.671 31.791 L33.699 32.035 L33.699 34.023 L33.671 34.267 L33.591 34.491 L33.466 34.688 L33.301 34.853 L33.104 34.979 L32.88 35.059 L32.636 35.087 L27.364 35.087 L27.12 35.059 L26.896 34.979 L26.699 34.853 L26.534 34.688 L26.409 34.491 L26.329 34.267 L26.301 34.023 L26.301 32.035 L26.321 31.826 L26.382 31.628 L26.479 31.445 L26.612 31.283 L26.774 31.15 L26.957 31.052 L27.156 30.992 L27.364 30.971" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M28.197 30.971 L28.197 29.723 L28.213 29.478 L28.261 29.243 L28.338 29.021 L28.443 28.812 L28.572 28.62 L28.725 28.447 L28.898 28.295 L29.09 28.165 L29.298 28.061 L29.521 27.983 L29.755 27.936 L30 27.919 L30.245 27.936 L30.479 27.983 L30.702 28.061 L30.91 28.165 L31.102 28.295 L31.275 28.447 L31.428 28.62 L31.557 28.812 L31.662 29.021 L31.739 29.243 L31.787 29.478 L31.803 29.723 L31.803 30.971" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

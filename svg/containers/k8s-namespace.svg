@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="208" viewBox="0 0 328 208" fill="none">
+  <rect x="4" y="4" width="320" height="200" rx="32" ry="32" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 6" />
+  <rect x="19" y="19" width="28" height="28" rx="7" ry="7" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1" />
+  <rect x="16" y="16" width="28" height="28" rx="7" ry="7" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M22 26.355 L22 24.84 L22.02 24.587 L22.079 24.342 L22.175 24.11 L22.306 23.895 L22.471 23.702 L22.665 23.537 L22.879 23.406 L23.111 23.31 L23.356 23.251 L23.609 23.231 L27.538 23.231 L29.148 24.982 L36.391 24.982 L36.644 25.002 L36.889 25.061 L37.121 25.157 L37.335 25.289 L37.529 25.454 L37.694 25.647 L37.825 25.862 L37.921 26.094 L37.98 26.338 L38 26.592 L38 35.16 L37.983 35.398 L37.932 35.625 L37.85 35.838 L37.741 36.036 L37.605 36.216 L37.446 36.374 L37.267 36.51 L37.069 36.62 L36.855 36.701 L36.628 36.752 L36.391 36.769 L23.609 36.769 L23.372 36.752 L23.145 36.701 L22.931 36.62 L22.733 36.51 L22.554 36.374 L22.395 36.216 L22.259 36.036 L22.15 35.838 L22.068 35.625 L22.017 35.398 L22 35.16 L22 26.355" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 28.438 L38 28.438" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

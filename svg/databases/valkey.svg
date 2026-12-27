@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.1" height="78.1" viewBox="0 0 78.1 78.1" fill="none">
+  <rect x="9" y="9" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffc078" stroke="#d9480f" stroke-width="1" />
+  <rect x="4" y="4" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M29.959 55.784 L15.568 47.445 L15.568 25.655 L36.55 13.55 L57.532 25.655 L57.532 47.445 L43.141 55.784" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M29.959 55.784 L36.55 51.48 L43.141 55.784" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30.766 46.1 L23.503 41.796 L23.503 31.304 L36.55 23.772 L49.597 31.304 L49.597 41.796 L42.334 46.1" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30.632 34.263 L30.673 34.961 L30.794 35.641 L30.992 36.297 L31.263 36.923 L31.603 37.512 L32.01 38.06 L32.479 38.559 L33.007 39.004 L33.591 39.389 L34.216 39.702 L34.865 39.937 L35.532 40.093 L36.21 40.172 L36.89 40.172 L37.568 40.093 L38.235 39.937 L38.884 39.702 L39.509 39.389 L40.093 39.004 L40.621 38.559 L41.09 38.06 L41.497 37.512 L41.837 36.923 L42.108 36.297 L42.306 35.641 L42.427 34.961 L42.468 34.263 L42.427 33.566 L42.306 32.886 L42.108 32.23 L41.837 31.604 L41.497 31.014 L41.09 30.467 L40.621 29.968 L40.093 29.523 L39.509 29.138 L38.884 28.825 L38.235 28.59 L37.568 28.433 L36.89 28.355 L36.21 28.355 L35.532 28.433 L34.865 28.59 L34.216 28.825 L33.591 29.138 L33.007 29.523 L32.479 29.968 L32.01 30.467 L31.603 31.014 L31.263 31.604 L30.992 32.23 L30.794 32.886 L30.673 33.566 L30.632 34.263" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36.55 40.182 L36.55 59.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36.55 49.328 L43.679 49.328" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36.55 55.246 L42.065 55.246" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
