@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.1" height="78.1" viewBox="0 0 78.1 78.1" fill="none">
+  <rect x="9" y="9" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffb4a2" stroke="#c2410c" stroke-width="1" />
+  <rect x="4" y="4" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M13.55 28.175 L27.022 28.175 L27.022 44.925 L13.55 44.925 L13.55 28.175" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17.191 36.55 L23.381 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27.022 36.55 L32.241 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.241 25.748 L45.714 25.748 L45.714 47.352 L32.241 47.352 L32.241 25.748" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35.882 33.03 L42.072 33.03" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35.882 40.07 L42.072 40.07" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M45.714 36.55 L50.933 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M47.534 32.545 L52.025 36.55 L47.534 40.555" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52.51 36.55 L52.565 37.169 L52.725 37.759 L52.982 38.31 L53.33 38.808 L53.762 39.241 L54.27 39.598 L54.834 39.86 L55.425 40.017 L56.03 40.07 L56.636 40.017 L57.227 39.86 L57.79 39.598 L58.299 39.241 L58.73 38.808 L59.078 38.31 L59.336 37.759 L59.495 37.169 L59.55 36.55 L59.495 35.931 L59.336 35.341 L59.078 34.79 L58.73 34.292 L58.299 33.859 L57.79 33.502 L57.227 33.24 L56.636 33.083 L56.03 33.03 L55.425 33.083 L54.834 33.24 L54.27 33.502 L53.762 33.859 L53.33 34.292 L52.982 34.79 L52.725 35.341 L52.565 35.931 L52.51 36.55" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

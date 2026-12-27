@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.1" height="78.1" viewBox="0 0 78.1 78.1" fill="none">
+  <rect x="9" y="9" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffb4a2" stroke="#c2410c" stroke-width="1" />
+  <rect x="4" y="4" width="65.1" height="65.1" rx="16.275" ry="16.275" fill="#ffffff" stroke="#1e1e1e" stroke-width="2" />
+  <path d="M13.55 22.267 L59.55 22.267 L59.55 56.107 L13.55 56.107 L13.55 22.267" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13.55 32.228 L59.55 32.228" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M26.442 22.267 L26.442 16.993 L46.658 16.993 L46.658 22.267" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36.55 38.088 L37.342 38.122 L38.116 38.229 L38.868 38.406 L39.595 38.65 L40.293 38.957 L40.958 39.326 L41.585 39.752 L42.172 40.234 L42.713 40.768 L43.205 41.35 L43.644 41.979 L44.026 42.651 L44.347 43.364 L44.603 44.114 L44.788 44.884 L44.897 45.658 L44.934 46.43 L44.899 47.196 L44.795 47.952 L44.624 48.692 L44.386 49.412 L44.084 50.108 L43.719 50.775 L43.294 51.408 L42.81 52.003 L42.268 52.555 L41.672 53.059 L41.021 53.512 L40.331 53.901 L39.617 54.219 L38.885 54.466 L38.138 54.643 L37.383 54.751 L36.624 54.789 L35.866 54.758 L35.114 54.659 L34.373 54.491 L33.647 54.256 L32.942 53.954 L32.263 53.585 L31.614 53.15 L31.001 52.648 L30.437 52.092 L29.935 51.493 L29.496 50.856 L29.121 50.187 L28.81 49.491 L28.565 48.771 L28.387 48.034 L28.275 47.284 L28.233 46.525 L28.259 45.763 L28.356 45.002 L28.525 44.247 L28.765 43.504 L29.079 42.776" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27.321 38.088 L33.327 38.088 L33.327 44.095" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

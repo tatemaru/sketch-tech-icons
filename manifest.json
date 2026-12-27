@@ -1,0 +1,4600 @@
+{
+  "style": "offset-shadow",
+  "generatedAt": "2026-12-27T08:50:50.000Z",
+  "counts": {
+    "icons": 377,
+    "containers": 14,
+    "categories": 13
+  },
+  "categories": [
+    {
+      "id": "general",
+      "title": "General",
+      "titleJa": "汎用アーキテクチャパーツ",
+      "count": 20,
+      "shadow": {
+        "fill": "#cbd5e1",
+        "stroke": "#475569"
+      },
+      "preview": "./previews/general.png",
+      "library": "./excalidraw/general.excalidrawlib"
+    },
+    {
+      "id": "languages",
+      "title": "Languages & Frameworks",
+      "titleJa": "言語・フレームワーク",
+      "count": 40,
+      "shadow": {
+        "fill": "#74c0fc",
+        "stroke": "#1971c2"
+      },
+      "preview": "./previews/languages.png",
+      "library": "./excalidraw/languages.excalidrawlib"
+    },
+    {
+      "id": "web-middleware",
+      "title": "Web Servers, Proxies & Messaging",
+      "titleJa": "Webサーバー・プロキシ・メッセージング",
+      "count": 32,
+      "shadow": {
+        "fill": "#63e6be",
+        "stroke": "#087f5b"
+      },
+      "preview": "./previews/web-middleware.png",
+      "library": "./excalidraw/web-middleware.excalidrawlib"
+    },
+    {
+      "id": "databases",
+      "title": "Databases, Caches & Search",
+      "titleJa": "データベース・キャッシュ・検索",
+      "count": 35,
+      "shadow": {
+        "fill": "#ffc078",
+        "stroke": "#d9480f"
+      },
+      "preview": "./previews/databases.png",
+      "library": "./excalidraw/databases.excalidrawlib"
+    },
+    {
+      "id": "devops-infra",
+      "title": "Containers, CI/CD & Observability",
+      "titleJa": "コンテナ・CI/CD・オブザーバビリティ",
+      "count": 36,
+      "shadow": {
+        "fill": "#d0bfff",
+        "stroke": "#7048e8"
+      },
+      "preview": "./previews/devops-infra.png",
+      "library": "./excalidraw/devops-infra.excalidrawlib"
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud Platforms & Core Services",
+      "titleJa": "クラウドプラットフォーム・主要サービス",
+      "count": 12,
+      "shadow": {
+        "fill": "#99e9f2",
+        "stroke": "#0c8599"
+      },
+      "preview": "./previews/cloud.png",
+      "library": "./excalidraw/cloud.excalidrawlib"
+    },
+    {
+      "id": "aws",
+      "title": "AWS",
+      "titleJa": "AWSサービス",
+      "count": 85,
+      "shadow": {
+        "fill": "#ffb4a2",
+        "stroke": "#c2410c"
+      },
+      "preview": "./previews/aws.png",
+      "library": "./excalidraw/aws.excalidrawlib"
+    },
+    {
+      "id": "gcp",
+      "title": "Google Cloud",
+      "titleJa": "Google Cloudサービス",
+      "count": 22,
+      "shadow": {
+        "fill": "#c7d2fe",
+        "stroke": "#4338ca"
+      },
+      "preview": "./previews/gcp.png",
+      "library": "./excalidraw/gcp.excalidrawlib"
+    },
+    {
+      "id": "azure",
+      "title": "Azure",
+      "titleJa": "Azureサービス",
+      "count": 22,
+      "shadow": {
+        "fill": "#99f6e4",
+        "stroke": "#0f766e"
+      },
+      "preview": "./previews/azure.png",
+      "library": "./excalidraw/azure.excalidrawlib"
+    },
+    {
+      "id": "os",
+      "title": "Operating Systems",
+      "titleJa": "OS・Linuxディストリビューション",
+      "count": 18,
+      "shadow": {
+        "fill": "#d9f99d",
+        "stroke": "#4d7c0f"
+      },
+      "preview": "./previews/os.png",
+      "library": "./excalidraw/os.excalidrawlib"
+    },
+    {
+      "id": "saas-tools",
+      "title": "SaaS & Tools",
+      "titleJa": "SaaS・開発ツール",
+      "count": 19,
+      "shadow": {
+        "fill": "#fecdd3",
+        "stroke": "#be123c"
+      },
+      "preview": "./previews/saas-tools.png",
+      "library": "./excalidraw/saas-tools.excalidrawlib"
+    },
+    {
+      "id": "ai-ml",
+      "title": "AI / LLM / ML",
+      "titleJa": "AI・LLM・機械学習",
+      "count": 36,
+      "shadow": {
+        "fill": "#f5d0fe",
+        "stroke": "#a21caf"
+      },
+      "preview": "./previews/ai-ml.png",
+      "library": "./excalidraw/ai-ml.excalidrawlib"
+    },
+    {
+      "id": "containers",
+      "title": "Containers",
+      "titleJa": "Containers",
+      "count": 14,
+      "shadow": {
+        "fill": "#cbd5e1",
+        "stroke": "#334155"
+      },
+      "preview": "./previews/containers.png",
+      "library": "./excalidraw/containers.excalidrawlib"
+    }
+  ],
+  "libraries": [
+    {
+      "id": "general",
+      "title": "General",
+      "titleJa": "汎用アーキテクチャパーツ",
+      "file": "./excalidraw/general.excalidrawlib",
+      "count": 20
+    },
+    {
+      "id": "languages",
+      "title": "Languages & Frameworks",
+      "titleJa": "言語・フレームワーク",
+      "file": "./excalidraw/languages.excalidrawlib",
+      "count": 40
+    },
+    {
+      "id": "web-middleware",
+      "title": "Web Servers, Proxies & Messaging",
+      "titleJa": "Webサーバー・プロキシ・メッセージング",
+      "file": "./excalidraw/web-middleware.excalidrawlib",
+      "count": 32
+    },
+    {
+      "id": "databases",
+      "title": "Databases, Caches & Search",
+      "titleJa": "データベース・キャッシュ・検索",
+      "file": "./excalidraw/databases.excalidrawlib",
+      "count": 35
+    },
+    {
+      "id": "devops-infra",
+      "title": "Containers, CI/CD & Observability",
+      "titleJa": "コンテナ・CI/CD・オブザーバビリティ",
+      "file": "./excalidraw/devops-infra.excalidrawlib",
+      "count": 36
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud Platforms & Core Services",
+      "titleJa": "クラウドプラットフォーム・主要サービス",
+      "file": "./excalidraw/cloud.excalidrawlib",
+      "count": 12
+    },
+    {
+      "id": "aws",
+      "title": "AWS",
+      "titleJa": "AWSサービス",
+      "file": "./excalidraw/aws.excalidrawlib",
+      "count": 85
+    },
+    {
+      "id": "gcp",
+      "title": "Google Cloud",
+      "titleJa": "Google Cloudサービス",
+      "file": "./excalidraw/gcp.excalidrawlib",
+      "count": 22
+    },
+    {
+      "id": "azure",
+      "title": "Azure",
+      "titleJa": "Azureサービス",
+      "file": "./excalidraw/azure.excalidrawlib",
+      "count": 22
+    },
+    {
+      "id": "os",
+      "title": "Operating Systems",
+      "titleJa": "OS・Linuxディストリビューション",
+      "file": "./excalidraw/os.excalidrawlib",
+      "count": 18
+    },
+    {
+      "id": "saas-tools",
+      "title": "SaaS & Tools",
+      "titleJa": "SaaS・開発ツール",
+      "file": "./excalidraw/saas-tools.excalidrawlib",
+      "count": 19
+    },
+    {
+      "id": "ai-ml",
+      "title": "AI / LLM / ML",
+      "titleJa": "AI・LLM・機械学習",
+      "file": "./excalidraw/ai-ml.excalidrawlib",
+      "count": 36
+    },
+    {
+      "id": "containers",
+      "title": "Containers",
+      "titleJa": "Containers",
+      "file": "./excalidraw/containers.excalidrawlib",
+      "count": 14
+    },
+    {
+      "id": "all",
+      "title": "All categories",
+      "titleJa": "すべて",
+      "file": "./excalidraw/all.excalidrawlib",
+      "count": 391
+    }
+  ],
+  "icons": [
+    {
+      "id": "user",
+      "name": "User",
+      "titleJa": "User",
+      "category": "general",
+      "source": "local:general/user.svg",
+      "paths": {
+        "svg": "./svg/general/user.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "users",
+      "name": "Users",
+      "titleJa": "Users",
+      "category": "general",
+      "source": "local:general/users.svg",
+      "paths": {
+        "svg": "./svg/general/users.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "browser",
+      "name": "Browser",
+      "titleJa": "Browser",
+      "category": "general",
+      "source": "local:general/browser.svg",
+      "paths": {
+        "svg": "./svg/general/browser.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile",
+      "titleJa": "Mobile",
+      "category": "general",
+      "source": "local:general/mobile.svg",
+      "paths": {
+        "svg": "./svg/general/mobile.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "titleJa": "Laptop",
+      "category": "general",
+      "source": "local:general/laptop.svg",
+      "paths": {
+        "svg": "./svg/general/laptop.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "server",
+      "name": "Server",
+      "titleJa": "Server",
+      "category": "general",
+      "source": "local:general/server.svg",
+      "paths": {
+        "svg": "./svg/general/server.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "load-balancer",
+      "name": "Load Balancer",
+      "titleJa": "Load Balancer",
+      "category": "general",
+      "source": "local:general/load-balancer.svg",
+      "paths": {
+        "svg": "./svg/general/load-balancer.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "api",
+      "name": "API",
+      "titleJa": "API",
+      "category": "general",
+      "source": "local:general/api.svg",
+      "paths": {
+        "svg": "./svg/general/api.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "firewall",
+      "name": "Firewall",
+      "titleJa": "Firewall",
+      "category": "general",
+      "source": "local:general/firewall.svg",
+      "paths": {
+        "svg": "./svg/general/firewall.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "auth-lock",
+      "name": "Auth / Lock",
+      "titleJa": "Auth / Lock",
+      "category": "general",
+      "source": "local:general/auth-lock.svg",
+      "paths": {
+        "svg": "./svg/general/auth-lock.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "key",
+      "name": "Key",
+      "titleJa": "Key",
+      "category": "general",
+      "source": "local:general/key.svg",
+      "paths": {
+        "svg": "./svg/general/key.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "database",
+      "name": "Database",
+      "titleJa": "Database",
+      "category": "general",
+      "source": "local:general/database.svg",
+      "paths": {
+        "svg": "./svg/general/database.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "cache",
+      "name": "Cache",
+      "titleJa": "Cache",
+      "category": "general",
+      "source": "local:general/cache.svg",
+      "paths": {
+        "svg": "./svg/general/cache.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "queue",
+      "name": "Queue",
+      "titleJa": "Queue",
+      "category": "general",
+      "source": "local:general/queue.svg",
+      "paths": {
+        "svg": "./svg/general/queue.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "titleJa": "Storage",
+      "category": "general",
+      "source": "local:general/storage.svg",
+      "paths": {
+        "svg": "./svg/general/storage.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "scheduler",
+      "name": "Cron / Batch",
+      "titleJa": "Cron / Batch",
+      "category": "general",
+      "source": "local:general/scheduler.svg",
+      "paths": {
+        "svg": "./svg/general/scheduler.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "webhook",
+      "name": "Webhook",
+      "titleJa": "Webhook",
+      "category": "general",
+      "source": "local:general/webhook.svg",
+      "paths": {
+        "svg": "./svg/general/webhook.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "mail",
+      "name": "Mail",
+      "titleJa": "Mail",
+      "category": "general",
+      "source": "local:general/mail.svg",
+      "paths": {
+        "svg": "./svg/general/mail.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "notification",
+      "name": "Notification",
+      "titleJa": "Notification",
+      "category": "general",
+      "source": "local:general/notification.svg",
+      "paths": {
+        "svg": "./svg/general/notification.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "logs",
+      "name": "Logs",
+      "titleJa": "Logs",
+      "category": "general",
+      "source": "local:general/logs.svg",
+      "paths": {
+        "svg": "./svg/general/logs.svg",
+        "library": "./excalidraw/general.excalidrawlib"
+      }
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "titleJa": "PHP",
+      "category": "languages",
+      "source": "local:php-plain.svg",
+      "paths": {
+        "svg": "./svg/languages/php.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "titleJa": "Python",
+      "category": "languages",
+      "source": "simple-icons:python",
+      "paths": {
+        "svg": "./svg/languages/python.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "titleJa": "TypeScript",
+      "category": "languages",
+      "source": "simple-icons:typescript",
+      "paths": {
+        "svg": "./svg/languages/typescript.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "titleJa": "JavaScript",
+      "category": "languages",
+      "source": "simple-icons:javascript",
+      "paths": {
+        "svg": "./svg/languages/javascript.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "titleJa": "Go",
+      "category": "languages",
+      "source": "simple-icons:go",
+      "paths": {
+        "svg": "./svg/languages/go.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "titleJa": "Rust",
+      "category": "languages",
+      "source": "simple-icons:rust",
+      "paths": {
+        "svg": "./svg/languages/rust.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "titleJa": "Java",
+      "category": "languages",
+      "source": "local:java-plain.svg",
+      "paths": {
+        "svg": "./svg/languages/java.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "titleJa": "Ruby",
+      "category": "languages",
+      "source": "simple-icons:ruby",
+      "paths": {
+        "svg": "./svg/languages/ruby.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "titleJa": "Kotlin",
+      "category": "languages",
+      "source": "simple-icons:kotlin",
+      "paths": {
+        "svg": "./svg/languages/kotlin.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "titleJa": "Swift",
+      "category": "languages",
+      "source": "simple-icons:swift",
+      "paths": {
+        "svg": "./svg/languages/swift.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "titleJa": "Laravel",
+      "category": "languages",
+      "source": "simple-icons:laravel",
+      "paths": {
+        "svg": "./svg/languages/laravel.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "titleJa": "FastAPI",
+      "category": "languages",
+      "source": "simple-icons:fastapi",
+      "paths": {
+        "svg": "./svg/languages/fastapi.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "titleJa": "Django",
+      "category": "languages",
+      "source": "simple-icons:django",
+      "paths": {
+        "svg": "./svg/languages/django.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "titleJa": "Next.js",
+      "category": "languages",
+      "source": "simple-icons:nextdotjs",
+      "paths": {
+        "svg": "./svg/languages/nextjs.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "titleJa": "React",
+      "category": "languages",
+      "source": "simple-icons:react",
+      "paths": {
+        "svg": "./svg/languages/react.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "vuejs",
+      "name": "Vue.js",
+      "titleJa": "Vue.js",
+      "category": "languages",
+      "source": "simple-icons:vuedotjs",
+      "paths": {
+        "svg": "./svg/languages/vuejs.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "titleJa": "Node.js",
+      "category": "languages",
+      "source": "simple-icons:nodedotjs",
+      "paths": {
+        "svg": "./svg/languages/nodejs.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "cakephp",
+      "name": "CakePHP",
+      "titleJa": "CakePHP",
+      "category": "languages",
+      "source": "simple-icons:cakephp",
+      "paths": {
+        "svg": "./svg/languages/cakephp.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "symfony",
+      "name": "Symfony",
+      "titleJa": "Symfony",
+      "category": "languages",
+      "source": "simple-icons:symfony",
+      "paths": {
+        "svg": "./svg/languages/symfony.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "flask",
+      "name": "Flask",
+      "titleJa": "Flask",
+      "category": "languages",
+      "source": "simple-icons:flask",
+      "paths": {
+        "svg": "./svg/languages/flask.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "titleJa": "Express",
+      "category": "languages",
+      "source": "simple-icons:express",
+      "paths": {
+        "svg": "./svg/languages/express.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "titleJa": "NestJS",
+      "category": "languages",
+      "source": "simple-icons:nestjs",
+      "paths": {
+        "svg": "./svg/languages/nestjs.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "hono",
+      "name": "Hono",
+      "titleJa": "Hono",
+      "category": "languages",
+      "source": "simple-icons:hono",
+      "paths": {
+        "svg": "./svg/languages/hono.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "fastify",
+      "name": "Fastify",
+      "titleJa": "Fastify",
+      "category": "languages",
+      "source": "simple-icons:fastify",
+      "paths": {
+        "svg": "./svg/languages/fastify.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "nuxt",
+      "name": "Nuxt",
+      "titleJa": "Nuxt",
+      "category": "languages",
+      "source": "simple-icons:nuxt",
+      "paths": {
+        "svg": "./svg/languages/nuxt.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "titleJa": "Svelte",
+      "category": "languages",
+      "source": "simple-icons:svelte",
+      "paths": {
+        "svg": "./svg/languages/svelte.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "titleJa": "Astro",
+      "category": "languages",
+      "source": "simple-icons:astro",
+      "paths": {
+        "svg": "./svg/languages/astro.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "titleJa": "Angular",
+      "category": "languages",
+      "source": "simple-icons:angular",
+      "paths": {
+        "svg": "./svg/languages/angular.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "remix",
+      "name": "Remix",
+      "titleJa": "Remix",
+      "category": "languages",
+      "source": "simple-icons:remix",
+      "paths": {
+        "svg": "./svg/languages/remix.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind CSS",
+      "titleJa": "Tailwind CSS",
+      "category": "languages",
+      "source": "simple-icons:tailwindcss",
+      "paths": {
+        "svg": "./svg/languages/tailwindcss.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "titleJa": "Vite",
+      "category": "languages",
+      "source": "simple-icons:vite",
+      "paths": {
+        "svg": "./svg/languages/vite.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "trpc",
+      "name": "tRPC",
+      "titleJa": "tRPC",
+      "category": "languages",
+      "source": "simple-icons:trpc",
+      "paths": {
+        "svg": "./svg/languages/trpc.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "apollo-graphql",
+      "name": "Apollo GraphQL",
+      "titleJa": "Apollo GraphQL",
+      "category": "languages",
+      "source": "simple-icons:apollographql",
+      "paths": {
+        "svg": "./svg/languages/apollo-graphql.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "spring-boot",
+      "name": "Spring Boot",
+      "titleJa": "Spring Boot",
+      "category": "languages",
+      "source": "simple-icons:springboot",
+      "paths": {
+        "svg": "./svg/languages/spring-boot.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "rails",
+      "name": "Ruby on Rails",
+      "titleJa": "Ruby on Rails",
+      "category": "languages",
+      "source": "simple-icons:rubyonrails",
+      "paths": {
+        "svg": "./svg/languages/rails.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "gin",
+      "name": "Gin",
+      "titleJa": "Gin",
+      "category": "languages",
+      "source": "simple-icons:gin",
+      "paths": {
+        "svg": "./svg/languages/gin.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "openapi",
+      "name": "OpenAPI",
+      "titleJa": "OpenAPI",
+      "category": "languages",
+      "source": "simple-icons:openapiinitiative",
+      "paths": {
+        "svg": "./svg/languages/openapi.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET",
+      "titleJa": ".NET",
+      "category": "languages",
+      "source": "simple-icons:dotnet",
+      "paths": {
+        "svg": "./svg/languages/dotnet.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "titleJa": "Elixir",
+      "category": "languages",
+      "source": "simple-icons:elixir",
+      "paths": {
+        "svg": "./svg/languages/elixir.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "titleJa": "Phoenix",
+      "category": "languages",
+      "source": "simple-icons:phoenixframework",
+      "paths": {
+        "svg": "./svg/languages/phoenix.svg",
+        "library": "./excalidraw/languages.excalidrawlib"
+      }
+    },
+    {
+      "id": "nginx",
+      "name": "Nginx",
+      "titleJa": "Nginx",
+      "category": "web-middleware",
+      "source": "simple-icons:nginx",
+      "paths": {
+        "svg": "./svg/web-middleware/nginx.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "apache",
+      "name": "Apache",
+      "titleJa": "Apache",
+      "category": "web-middleware",
+      "source": "local:apache-plain.svg",
+      "paths": {
+        "svg": "./svg/web-middleware/apache.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "titleJa": "Caddy",
+      "category": "web-middleware",
+      "source": "simple-icons:caddy",
+      "paths": {
+        "svg": "./svg/web-middleware/caddy.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "haproxy",
+      "name": "HAProxy",
+      "titleJa": "HAProxy",
+      "category": "web-middleware",
+      "source": "simple-icons:haproxy",
+      "paths": {
+        "svg": "./svg/web-middleware/haproxy.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "envoy",
+      "name": "Envoy",
+      "titleJa": "Envoy",
+      "category": "web-middleware",
+      "source": "simple-icons:envoyproxy",
+      "paths": {
+        "svg": "./svg/web-middleware/envoy.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "titleJa": "GraphQL",
+      "category": "web-middleware",
+      "source": "simple-icons:graphql",
+      "paths": {
+        "svg": "./svg/web-middleware/graphql.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "titleJa": "Kafka",
+      "category": "web-middleware",
+      "source": "simple-icons:apachekafka",
+      "paths": {
+        "svg": "./svg/web-middleware/kafka.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "titleJa": "RabbitMQ",
+      "category": "web-middleware",
+      "source": "simple-icons:rabbitmq",
+      "paths": {
+        "svg": "./svg/web-middleware/rabbitmq.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "traefik",
+      "name": "Traefik",
+      "titleJa": "Traefik",
+      "category": "web-middleware",
+      "source": "simple-icons:traefikproxy",
+      "paths": {
+        "svg": "./svg/web-middleware/traefik.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "nats",
+      "name": "NATS",
+      "titleJa": "NATS",
+      "category": "web-middleware",
+      "source": "simple-icons:natsdotio",
+      "paths": {
+        "svg": "./svg/web-middleware/nats.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "kong",
+      "name": "Kong",
+      "titleJa": "Kong",
+      "category": "web-middleware",
+      "source": "simple-icons:kong",
+      "paths": {
+        "svg": "./svg/web-middleware/kong.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "tomcat",
+      "name": "Tomcat",
+      "titleJa": "Tomcat",
+      "category": "web-middleware",
+      "source": "simple-icons:apachetomcat",
+      "paths": {
+        "svg": "./svg/web-middleware/tomcat.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "jetty",
+      "name": "Jetty",
+      "titleJa": "Jetty",
+      "category": "web-middleware",
+      "source": "simple-icons:eclipsejetty",
+      "paths": {
+        "svg": "./svg/web-middleware/jetty.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "gunicorn",
+      "name": "Gunicorn",
+      "titleJa": "Gunicorn",
+      "category": "web-middleware",
+      "source": "simple-icons:gunicorn",
+      "paths": {
+        "svg": "./svg/web-middleware/gunicorn.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "pm2",
+      "name": "PM2",
+      "titleJa": "PM2",
+      "category": "web-middleware",
+      "source": "simple-icons:pm2",
+      "paths": {
+        "svg": "./svg/web-middleware/pm2.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "keycloak",
+      "name": "Keycloak",
+      "titleJa": "Keycloak",
+      "category": "web-middleware",
+      "source": "simple-icons:keycloak",
+      "paths": {
+        "svg": "./svg/web-middleware/keycloak.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "authelia",
+      "name": "Authelia",
+      "titleJa": "Authelia",
+      "category": "web-middleware",
+      "source": "simple-icons:authelia",
+      "paths": {
+        "svg": "./svg/web-middleware/authelia.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "vault",
+      "name": "Vault",
+      "titleJa": "Vault",
+      "category": "web-middleware",
+      "source": "simple-icons:vault",
+      "paths": {
+        "svg": "./svg/web-middleware/vault.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "consul",
+      "name": "Consul",
+      "titleJa": "Consul",
+      "category": "web-middleware",
+      "source": "simple-icons:consul",
+      "paths": {
+        "svg": "./svg/web-middleware/consul.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "istio",
+      "name": "Istio",
+      "titleJa": "Istio",
+      "category": "web-middleware",
+      "source": "simple-icons:istio",
+      "paths": {
+        "svg": "./svg/web-middleware/istio.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "linkerd",
+      "name": "Linkerd",
+      "titleJa": "Linkerd",
+      "category": "web-middleware",
+      "source": "simple-icons:linkerd",
+      "paths": {
+        "svg": "./svg/web-middleware/linkerd.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "pulsar",
+      "name": "Pulsar",
+      "titleJa": "Pulsar",
+      "category": "web-middleware",
+      "source": "simple-icons:apachepulsar",
+      "paths": {
+        "svg": "./svg/web-middleware/pulsar.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "rocketmq",
+      "name": "RocketMQ",
+      "titleJa": "RocketMQ",
+      "category": "web-middleware",
+      "source": "simple-icons:apacherocketmq",
+      "paths": {
+        "svg": "./svg/web-middleware/rocketmq.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "mosquitto",
+      "name": "Mosquitto",
+      "titleJa": "Mosquitto",
+      "category": "web-middleware",
+      "source": "simple-icons:eclipsemosquitto",
+      "paths": {
+        "svg": "./svg/web-middleware/mosquitto.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "titleJa": "Celery",
+      "category": "web-middleware",
+      "source": "simple-icons:celery",
+      "paths": {
+        "svg": "./svg/web-middleware/celery.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "sidekiq",
+      "name": "Sidekiq",
+      "titleJa": "Sidekiq",
+      "category": "web-middleware",
+      "source": "simple-icons:sidekiq",
+      "paths": {
+        "svg": "./svg/web-middleware/sidekiq.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "fluentd",
+      "name": "Fluentd",
+      "titleJa": "Fluentd",
+      "category": "web-middleware",
+      "source": "simple-icons:fluentd",
+      "paths": {
+        "svg": "./svg/web-middleware/fluentd.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "fluent-bit",
+      "name": "Fluent Bit",
+      "titleJa": "Fluent Bit",
+      "category": "web-middleware",
+      "source": "simple-icons:fluentbit",
+      "paths": {
+        "svg": "./svg/web-middleware/fluent-bit.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "logstash",
+      "name": "Logstash",
+      "titleJa": "Logstash",
+      "category": "web-middleware",
+      "source": "simple-icons:logstash",
+      "paths": {
+        "svg": "./svg/web-middleware/logstash.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "kibana",
+      "name": "Kibana",
+      "titleJa": "Kibana",
+      "category": "web-middleware",
+      "source": "simple-icons:kibana",
+      "paths": {
+        "svg": "./svg/web-middleware/kibana.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "airflow",
+      "name": "Airflow",
+      "titleJa": "Airflow",
+      "category": "web-middleware",
+      "source": "simple-icons:apacheairflow",
+      "paths": {
+        "svg": "./svg/web-middleware/airflow.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "temporal",
+      "name": "Temporal",
+      "titleJa": "Temporal",
+      "category": "web-middleware",
+      "source": "simple-icons:temporal",
+      "paths": {
+        "svg": "./svg/web-middleware/temporal.svg",
+        "library": "./excalidraw/web-middleware.excalidrawlib"
+      }
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "titleJa": "MySQL",
+      "category": "databases",
+      "source": "local:mysql-original.svg",
+      "paths": {
+        "svg": "./svg/databases/mysql.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "titleJa": "PostgreSQL",
+      "category": "databases",
+      "source": "simple-icons:postgresql",
+      "paths": {
+        "svg": "./svg/databases/postgresql.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "titleJa": "Redis",
+      "category": "databases",
+      "source": "local:redis-plain.svg",
+      "paths": {
+        "svg": "./svg/databases/redis.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "valkey",
+      "name": "Valkey",
+      "titleJa": "Valkey",
+      "category": "databases",
+      "source": "local:databases/valkey.svg",
+      "paths": {
+        "svg": "./svg/databases/valkey.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "titleJa": "SQLite",
+      "category": "databases",
+      "source": "simple-icons:sqlite",
+      "paths": {
+        "svg": "./svg/databases/sqlite.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "titleJa": "MongoDB",
+      "category": "databases",
+      "source": "simple-icons:mongodb",
+      "paths": {
+        "svg": "./svg/databases/mongodb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "titleJa": "Elasticsearch",
+      "category": "databases",
+      "source": "simple-icons:elasticsearch",
+      "paths": {
+        "svg": "./svg/databases/elasticsearch.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "opensearch",
+      "name": "OpenSearch",
+      "titleJa": "OpenSearch",
+      "category": "databases",
+      "source": "simple-icons:opensearch",
+      "paths": {
+        "svg": "./svg/databases/opensearch.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "mariadb",
+      "name": "MariaDB",
+      "titleJa": "MariaDB",
+      "category": "databases",
+      "source": "simple-icons:mariadb",
+      "paths": {
+        "svg": "./svg/databases/mariadb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "cassandra",
+      "name": "Cassandra",
+      "titleJa": "Cassandra",
+      "category": "databases",
+      "source": "simple-icons:apachecassandra",
+      "paths": {
+        "svg": "./svg/databases/cassandra.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "titleJa": "ClickHouse",
+      "category": "databases",
+      "source": "simple-icons:clickhouse",
+      "paths": {
+        "svg": "./svg/databases/clickhouse.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "neo4j",
+      "name": "Neo4j",
+      "titleJa": "Neo4j",
+      "category": "databases",
+      "source": "simple-icons:neo4j",
+      "paths": {
+        "svg": "./svg/databases/neo4j.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "etcd",
+      "name": "etcd",
+      "titleJa": "etcd",
+      "category": "databases",
+      "source": "simple-icons:etcd",
+      "paths": {
+        "svg": "./svg/databases/etcd.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "minio",
+      "name": "MinIO",
+      "titleJa": "MinIO",
+      "category": "databases",
+      "source": "simple-icons:minio",
+      "paths": {
+        "svg": "./svg/databases/minio.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "duckdb",
+      "name": "DuckDB",
+      "titleJa": "DuckDB",
+      "category": "databases",
+      "source": "simple-icons:duckdb",
+      "paths": {
+        "svg": "./svg/databases/duckdb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "cockroachdb",
+      "name": "CockroachDB",
+      "titleJa": "CockroachDB",
+      "category": "databases",
+      "source": "simple-icons:cockroachlabs",
+      "paths": {
+        "svg": "./svg/databases/cockroachdb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "tidb",
+      "name": "TiDB",
+      "titleJa": "TiDB",
+      "category": "databases",
+      "source": "simple-icons:tidb",
+      "paths": {
+        "svg": "./svg/databases/tidb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "vitess",
+      "name": "Vitess",
+      "titleJa": "Vitess",
+      "category": "databases",
+      "source": "simple-icons:vitess",
+      "paths": {
+        "svg": "./svg/databases/vitess.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "scylladb",
+      "name": "ScyllaDB",
+      "titleJa": "ScyllaDB",
+      "category": "databases",
+      "source": "simple-icons:scylladb",
+      "paths": {
+        "svg": "./svg/databases/scylladb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "couchbase",
+      "name": "Couchbase",
+      "titleJa": "Couchbase",
+      "category": "databases",
+      "source": "simple-icons:couchbase",
+      "paths": {
+        "svg": "./svg/databases/couchbase.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "couchdb",
+      "name": "CouchDB",
+      "titleJa": "CouchDB",
+      "category": "databases",
+      "source": "simple-icons:apachecouchdb",
+      "paths": {
+        "svg": "./svg/databases/couchdb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "surrealdb",
+      "name": "SurrealDB",
+      "titleJa": "SurrealDB",
+      "category": "databases",
+      "source": "simple-icons:surrealdb",
+      "paths": {
+        "svg": "./svg/databases/surrealdb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "influxdb",
+      "name": "InfluxDB",
+      "titleJa": "InfluxDB",
+      "category": "databases",
+      "source": "simple-icons:influxdb",
+      "paths": {
+        "svg": "./svg/databases/influxdb.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "timescale",
+      "name": "Timescale",
+      "titleJa": "Timescale",
+      "category": "databases",
+      "source": "simple-icons:timescale",
+      "paths": {
+        "svg": "./svg/databases/timescale.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake",
+      "titleJa": "Snowflake",
+      "category": "databases",
+      "source": "simple-icons:snowflake",
+      "paths": {
+        "svg": "./svg/databases/snowflake.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "titleJa": "Databricks",
+      "category": "databases",
+      "source": "simple-icons:databricks",
+      "paths": {
+        "svg": "./svg/databases/databricks.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "titleJa": "Spark",
+      "category": "databases",
+      "source": "simple-icons:apachespark",
+      "paths": {
+        "svg": "./svg/databases/spark.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "flink",
+      "name": "Flink",
+      "titleJa": "Flink",
+      "category": "databases",
+      "source": "simple-icons:apacheflink",
+      "paths": {
+        "svg": "./svg/databases/flink.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "trino",
+      "name": "Trino",
+      "titleJa": "Trino",
+      "category": "databases",
+      "source": "simple-icons:trino",
+      "paths": {
+        "svg": "./svg/databases/trino.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "metabase",
+      "name": "Metabase",
+      "titleJa": "Metabase",
+      "category": "databases",
+      "source": "simple-icons:metabase",
+      "paths": {
+        "svg": "./svg/databases/metabase.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "titleJa": "Meilisearch",
+      "category": "databases",
+      "source": "simple-icons:meilisearch",
+      "paths": {
+        "svg": "./svg/databases/meilisearch.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "titleJa": "Qdrant",
+      "category": "databases",
+      "source": "simple-icons:qdrant",
+      "paths": {
+        "svg": "./svg/databases/qdrant.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "milvus",
+      "name": "Milvus",
+      "titleJa": "Milvus",
+      "category": "databases",
+      "source": "simple-icons:milvus",
+      "paths": {
+        "svg": "./svg/databases/milvus.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "titleJa": "Prisma",
+      "category": "databases",
+      "source": "simple-icons:prisma",
+      "paths": {
+        "svg": "./svg/databases/prisma.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "drizzle",
+      "name": "Drizzle",
+      "titleJa": "Drizzle",
+      "category": "databases",
+      "source": "simple-icons:drizzle",
+      "paths": {
+        "svg": "./svg/databases/drizzle.svg",
+        "library": "./excalidraw/databases.excalidrawlib"
+      }
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "titleJa": "Docker",
+      "category": "devops-infra",
+      "source": "simple-icons:docker",
+      "paths": {
+        "svg": "./svg/devops-infra/docker.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "titleJa": "Kubernetes",
+      "category": "devops-infra",
+      "source": "simple-icons:kubernetes",
+      "paths": {
+        "svg": "./svg/devops-infra/kubernetes.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "titleJa": "Terraform",
+      "category": "devops-infra",
+      "source": "simple-icons:terraform",
+      "paths": {
+        "svg": "./svg/devops-infra/terraform.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "titleJa": "GitHub Actions",
+      "category": "devops-infra",
+      "source": "simple-icons:githubactions",
+      "paths": {
+        "svg": "./svg/devops-infra/github-actions.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "titleJa": "GitLab",
+      "category": "devops-infra",
+      "source": "simple-icons:gitlab",
+      "paths": {
+        "svg": "./svg/devops-infra/gitlab.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "titleJa": "Prometheus",
+      "category": "devops-infra",
+      "source": "simple-icons:prometheus",
+      "paths": {
+        "svg": "./svg/devops-infra/prometheus.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "titleJa": "Grafana",
+      "category": "devops-infra",
+      "source": "simple-icons:grafana",
+      "paths": {
+        "svg": "./svg/devops-infra/grafana.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "titleJa": "OpenTelemetry",
+      "category": "devops-infra",
+      "source": "simple-icons:opentelemetry",
+      "paths": {
+        "svg": "./svg/devops-infra/opentelemetry.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "titleJa": "Linux",
+      "category": "devops-infra",
+      "source": "simple-icons:linux",
+      "paths": {
+        "svg": "./svg/devops-infra/linux.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "ansible",
+      "name": "Ansible",
+      "titleJa": "Ansible",
+      "category": "devops-infra",
+      "source": "simple-icons:ansible",
+      "paths": {
+        "svg": "./svg/devops-infra/ansible.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "titleJa": "Jenkins",
+      "category": "devops-infra",
+      "source": "simple-icons:jenkins",
+      "paths": {
+        "svg": "./svg/devops-infra/jenkins.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "helm",
+      "name": "Helm",
+      "titleJa": "Helm",
+      "category": "devops-infra",
+      "source": "simple-icons:helm",
+      "paths": {
+        "svg": "./svg/devops-infra/helm.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "titleJa": "Git",
+      "category": "devops-infra",
+      "source": "simple-icons:git",
+      "paths": {
+        "svg": "./svg/devops-infra/git.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "argocd",
+      "name": "Argo CD",
+      "titleJa": "Argo CD",
+      "category": "devops-infra",
+      "source": "simple-icons:argo",
+      "paths": {
+        "svg": "./svg/devops-infra/argocd.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "podman",
+      "name": "Podman",
+      "titleJa": "Podman",
+      "category": "devops-infra",
+      "source": "simple-icons:podman",
+      "paths": {
+        "svg": "./svg/devops-infra/podman.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "containerd",
+      "name": "containerd",
+      "titleJa": "containerd",
+      "category": "devops-infra",
+      "source": "simple-icons:containerd",
+      "paths": {
+        "svg": "./svg/devops-infra/containerd.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "rancher",
+      "name": "Rancher",
+      "titleJa": "Rancher",
+      "category": "devops-infra",
+      "source": "simple-icons:rancher",
+      "paths": {
+        "svg": "./svg/devops-infra/rancher.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "k3s",
+      "name": "K3s",
+      "titleJa": "K3s",
+      "category": "devops-infra",
+      "source": "simple-icons:k3s",
+      "paths": {
+        "svg": "./svg/devops-infra/k3s.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "flux",
+      "name": "Flux",
+      "titleJa": "Flux",
+      "category": "devops-infra",
+      "source": "simple-icons:flux",
+      "paths": {
+        "svg": "./svg/devops-infra/flux.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "titleJa": "Harbor",
+      "category": "devops-infra",
+      "source": "simple-icons:harbor",
+      "paths": {
+        "svg": "./svg/devops-infra/harbor.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "cilium",
+      "name": "Cilium",
+      "titleJa": "Cilium",
+      "category": "devops-infra",
+      "source": "simple-icons:cilium",
+      "paths": {
+        "svg": "./svg/devops-infra/cilium.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad",
+      "titleJa": "Nomad",
+      "category": "devops-infra",
+      "source": "simple-icons:nomad",
+      "paths": {
+        "svg": "./svg/devops-infra/nomad.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "packer",
+      "name": "Packer",
+      "titleJa": "Packer",
+      "category": "devops-infra",
+      "source": "simple-icons:packer",
+      "paths": {
+        "svg": "./svg/devops-infra/packer.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "pulumi",
+      "name": "Pulumi",
+      "titleJa": "Pulumi",
+      "category": "devops-infra",
+      "source": "simple-icons:pulumi",
+      "paths": {
+        "svg": "./svg/devops-infra/pulumi.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "vagrant",
+      "name": "Vagrant",
+      "titleJa": "Vagrant",
+      "category": "devops-infra",
+      "source": "simple-icons:vagrant",
+      "paths": {
+        "svg": "./svg/devops-infra/vagrant.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "opentofu",
+      "name": "OpenTofu",
+      "titleJa": "OpenTofu",
+      "category": "devops-infra",
+      "source": "simple-icons:opentofu",
+      "paths": {
+        "svg": "./svg/devops-infra/opentofu.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "jaeger",
+      "name": "Jaeger",
+      "titleJa": "Jaeger",
+      "category": "devops-infra",
+      "source": "simple-icons:jaeger",
+      "paths": {
+        "svg": "./svg/devops-infra/jaeger.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "thanos",
+      "name": "Thanos",
+      "titleJa": "Thanos",
+      "category": "devops-infra",
+      "source": "simple-icons:thanos",
+      "paths": {
+        "svg": "./svg/devops-infra/thanos.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "circleci",
+      "name": "CircleCI",
+      "titleJa": "CircleCI",
+      "category": "devops-infra",
+      "source": "simple-icons:circleci",
+      "paths": {
+        "svg": "./svg/devops-infra/circleci.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "bazel",
+      "name": "Bazel",
+      "titleJa": "Bazel",
+      "category": "devops-infra",
+      "source": "simple-icons:bazel",
+      "paths": {
+        "svg": "./svg/devops-infra/bazel.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "sonarqube",
+      "name": "SonarQube",
+      "titleJa": "SonarQube",
+      "category": "devops-infra",
+      "source": "simple-icons:sonarqubeserver",
+      "paths": {
+        "svg": "./svg/devops-infra/sonarqube.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "renovate",
+      "name": "Renovate",
+      "titleJa": "Renovate",
+      "category": "devops-infra",
+      "source": "simple-icons:renovate",
+      "paths": {
+        "svg": "./svg/devops-infra/renovate.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "titleJa": "WireGuard",
+      "category": "devops-infra",
+      "source": "simple-icons:wireguard",
+      "paths": {
+        "svg": "./svg/devops-infra/wireguard.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "tailscale",
+      "name": "Tailscale",
+      "titleJa": "Tailscale",
+      "category": "devops-infra",
+      "source": "simple-icons:tailscale",
+      "paths": {
+        "svg": "./svg/devops-infra/tailscale.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "letsencrypt",
+      "name": "Let's Encrypt",
+      "titleJa": "Let's Encrypt",
+      "category": "devops-infra",
+      "source": "simple-icons:letsencrypt",
+      "paths": {
+        "svg": "./svg/devops-infra/letsencrypt.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "trivy",
+      "name": "Trivy",
+      "titleJa": "Trivy",
+      "category": "devops-infra",
+      "source": "simple-icons:trivy",
+      "paths": {
+        "svg": "./svg/devops-infra/trivy.svg",
+        "library": "./excalidraw/devops-infra.excalidrawlib"
+      }
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "titleJa": "AWS",
+      "category": "cloud",
+      "source": "local:amazonwebservices-plain.svg",
+      "paths": {
+        "svg": "./svg/cloud/aws.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "titleJa": "Google Cloud",
+      "category": "cloud",
+      "source": "simple-icons:googlecloud",
+      "paths": {
+        "svg": "./svg/cloud/google-cloud.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "titleJa": "Azure",
+      "category": "cloud",
+      "source": "local:azure-plain.svg",
+      "paths": {
+        "svg": "./svg/cloud/azure.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "titleJa": "Cloudflare",
+      "category": "cloud",
+      "source": "simple-icons:cloudflare",
+      "paths": {
+        "svg": "./svg/cloud/cloudflare.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "titleJa": "Vercel",
+      "category": "cloud",
+      "source": "simple-icons:vercel",
+      "paths": {
+        "svg": "./svg/cloud/vercel.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "titleJa": "Supabase",
+      "category": "cloud",
+      "source": "simple-icons:supabase",
+      "paths": {
+        "svg": "./svg/cloud/supabase.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "titleJa": "Firebase",
+      "category": "cloud",
+      "source": "simple-icons:firebase",
+      "paths": {
+        "svg": "./svg/cloud/firebase.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "titleJa": "DigitalOcean",
+      "category": "cloud",
+      "source": "simple-icons:digitalocean",
+      "paths": {
+        "svg": "./svg/cloud/digitalocean.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "titleJa": "Netlify",
+      "category": "cloud",
+      "source": "simple-icons:netlify",
+      "paths": {
+        "svg": "./svg/cloud/netlify.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "flyio",
+      "name": "Fly.io",
+      "titleJa": "Fly.io",
+      "category": "cloud",
+      "source": "simple-icons:flydotio",
+      "paths": {
+        "svg": "./svg/cloud/flyio.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "railway",
+      "name": "Railway",
+      "titleJa": "Railway",
+      "category": "cloud",
+      "source": "simple-icons:railway",
+      "paths": {
+        "svg": "./svg/cloud/railway.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "openstack",
+      "name": "OpenStack",
+      "titleJa": "OpenStack",
+      "category": "cloud",
+      "source": "simple-icons:openstack",
+      "paths": {
+        "svg": "./svg/cloud/openstack.svg",
+        "library": "./excalidraw/cloud.excalidrawlib"
+      }
+    },
+    {
+      "id": "ec2",
+      "name": "EC2",
+      "titleJa": "EC2",
+      "category": "aws",
+      "source": "local:aws/ec2.svg",
+      "paths": {
+        "svg": "./svg/aws/ec2.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "lambda",
+      "name": "Lambda",
+      "titleJa": "Lambda",
+      "category": "aws",
+      "source": "local:aws/lambda.svg",
+      "paths": {
+        "svg": "./svg/aws/lambda.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "ecs",
+      "name": "ECS",
+      "titleJa": "ECS",
+      "category": "aws",
+      "source": "local:aws/ecs.svg",
+      "paths": {
+        "svg": "./svg/aws/ecs.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "eks",
+      "name": "EKS",
+      "titleJa": "EKS",
+      "category": "aws",
+      "source": "local:aws/eks.svg",
+      "paths": {
+        "svg": "./svg/aws/eks.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "fargate",
+      "name": "Fargate",
+      "titleJa": "Fargate",
+      "category": "aws",
+      "source": "local:aws/fargate.svg",
+      "paths": {
+        "svg": "./svg/aws/fargate.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "s3",
+      "name": "S3",
+      "titleJa": "S3",
+      "category": "aws",
+      "source": "local:aws/s3.svg",
+      "paths": {
+        "svg": "./svg/aws/s3.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "ebs",
+      "name": "EBS",
+      "titleJa": "EBS",
+      "category": "aws",
+      "source": "local:aws/ebs.svg",
+      "paths": {
+        "svg": "./svg/aws/ebs.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "efs",
+      "name": "EFS",
+      "titleJa": "EFS",
+      "category": "aws",
+      "source": "local:aws/efs.svg",
+      "paths": {
+        "svg": "./svg/aws/efs.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "rds",
+      "name": "RDS",
+      "titleJa": "RDS",
+      "category": "aws",
+      "source": "local:aws/rds.svg",
+      "paths": {
+        "svg": "./svg/aws/rds.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "titleJa": "Aurora",
+      "category": "aws",
+      "source": "local:aws/aurora.svg",
+      "paths": {
+        "svg": "./svg/aws/aurora.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "dynamodb",
+      "name": "DynamoDB",
+      "titleJa": "DynamoDB",
+      "category": "aws",
+      "source": "local:aws/dynamodb.svg",
+      "paths": {
+        "svg": "./svg/aws/dynamodb.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "elasticache",
+      "name": "ElastiCache",
+      "titleJa": "ElastiCache",
+      "category": "aws",
+      "source": "local:aws/elasticache.svg",
+      "paths": {
+        "svg": "./svg/aws/elasticache.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "vpc",
+      "name": "VPC",
+      "titleJa": "VPC",
+      "category": "aws",
+      "source": "local:aws/vpc.svg",
+      "paths": {
+        "svg": "./svg/aws/vpc.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "route53",
+      "name": "Route 53",
+      "titleJa": "Route 53",
+      "category": "aws",
+      "source": "local:aws/route53.svg",
+      "paths": {
+        "svg": "./svg/aws/route53.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloudfront",
+      "name": "CloudFront",
+      "titleJa": "CloudFront",
+      "category": "aws",
+      "source": "local:aws/cloudfront.svg",
+      "paths": {
+        "svg": "./svg/aws/cloudfront.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "titleJa": "API Gateway",
+      "category": "aws",
+      "source": "local:aws/api-gateway.svg",
+      "paths": {
+        "svg": "./svg/aws/api-gateway.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "elb",
+      "name": "ELB",
+      "titleJa": "ELB",
+      "category": "aws",
+      "source": "local:aws/elb.svg",
+      "paths": {
+        "svg": "./svg/aws/elb.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "sqs",
+      "name": "SQS",
+      "titleJa": "SQS",
+      "category": "aws",
+      "source": "local:aws/sqs.svg",
+      "paths": {
+        "svg": "./svg/aws/sqs.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "sns",
+      "name": "SNS",
+      "titleJa": "SNS",
+      "category": "aws",
+      "source": "local:aws/sns.svg",
+      "paths": {
+        "svg": "./svg/aws/sns.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "eventbridge",
+      "name": "EventBridge",
+      "titleJa": "EventBridge",
+      "category": "aws",
+      "source": "local:aws/eventbridge.svg",
+      "paths": {
+        "svg": "./svg/aws/eventbridge.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "step-functions",
+      "name": "Step Functions",
+      "titleJa": "Step Functions",
+      "category": "aws",
+      "source": "local:aws/step-functions.svg",
+      "paths": {
+        "svg": "./svg/aws/step-functions.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "iam",
+      "name": "IAM",
+      "titleJa": "IAM",
+      "category": "aws",
+      "source": "local:aws/iam.svg",
+      "paths": {
+        "svg": "./svg/aws/iam.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "cognito",
+      "name": "Cognito",
+      "titleJa": "Cognito",
+      "category": "aws",
+      "source": "local:aws/cognito.svg",
+      "paths": {
+        "svg": "./svg/aws/cognito.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "kms",
+      "name": "KMS",
+      "titleJa": "KMS",
+      "category": "aws",
+      "source": "local:aws/kms.svg",
+      "paths": {
+        "svg": "./svg/aws/kms.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "secrets-manager",
+      "name": "Secrets Manager",
+      "titleJa": "Secrets Manager",
+      "category": "aws",
+      "source": "local:aws/secrets-manager.svg",
+      "paths": {
+        "svg": "./svg/aws/secrets-manager.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "waf",
+      "name": "WAF",
+      "titleJa": "WAF",
+      "category": "aws",
+      "source": "local:aws/waf.svg",
+      "paths": {
+        "svg": "./svg/aws/waf.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloudwatch",
+      "name": "CloudWatch",
+      "titleJa": "CloudWatch",
+      "category": "aws",
+      "source": "local:aws/cloudwatch.svg",
+      "paths": {
+        "svg": "./svg/aws/cloudwatch.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "ecr",
+      "name": "ECR",
+      "titleJa": "ECR",
+      "category": "aws",
+      "source": "local:aws/ecr.svg",
+      "paths": {
+        "svg": "./svg/aws/ecr.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "app-runner",
+      "name": "App Runner",
+      "titleJa": "App Runner",
+      "category": "aws",
+      "source": "local:aws/app-runner.svg",
+      "paths": {
+        "svg": "./svg/aws/app-runner.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "batch",
+      "name": "Batch",
+      "titleJa": "Batch",
+      "category": "aws",
+      "source": "local:aws/batch.svg",
+      "paths": {
+        "svg": "./svg/aws/batch.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "amplify",
+      "name": "Amplify",
+      "titleJa": "Amplify",
+      "category": "aws",
+      "source": "local:aws/amplify.svg",
+      "paths": {
+        "svg": "./svg/aws/amplify.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "codepipeline",
+      "name": "CodePipeline",
+      "titleJa": "CodePipeline",
+      "category": "aws",
+      "source": "local:aws/codepipeline.svg",
+      "paths": {
+        "svg": "./svg/aws/codepipeline.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "codebuild",
+      "name": "CodeBuild",
+      "titleJa": "CodeBuild",
+      "category": "aws",
+      "source": "local:aws/codebuild.svg",
+      "paths": {
+        "svg": "./svg/aws/codebuild.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "nat-gateway",
+      "name": "NAT Gateway",
+      "titleJa": "NAT Gateway",
+      "category": "aws",
+      "source": "local:aws/nat-gateway.svg",
+      "paths": {
+        "svg": "./svg/aws/nat-gateway.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "internet-gateway",
+      "name": "Internet GW",
+      "titleJa": "Internet GW",
+      "category": "aws",
+      "source": "local:aws/internet-gateway.svg",
+      "paths": {
+        "svg": "./svg/aws/internet-gateway.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "transit-gateway",
+      "name": "Transit GW",
+      "titleJa": "Transit GW",
+      "category": "aws",
+      "source": "local:aws/transit-gateway.svg",
+      "paths": {
+        "svg": "./svg/aws/transit-gateway.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "direct-connect",
+      "name": "Direct Connect",
+      "titleJa": "Direct Connect",
+      "category": "aws",
+      "source": "local:aws/direct-connect.svg",
+      "paths": {
+        "svg": "./svg/aws/direct-connect.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "privatelink",
+      "name": "PrivateLink",
+      "titleJa": "PrivateLink",
+      "category": "aws",
+      "source": "local:aws/privatelink.svg",
+      "paths": {
+        "svg": "./svg/aws/privatelink.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "acm",
+      "name": "ACM",
+      "titleJa": "ACM",
+      "category": "aws",
+      "source": "local:aws/acm.svg",
+      "paths": {
+        "svg": "./svg/aws/acm.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "ses",
+      "name": "SES",
+      "titleJa": "SES",
+      "category": "aws",
+      "source": "local:aws/ses.svg",
+      "paths": {
+        "svg": "./svg/aws/ses.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "redshift",
+      "name": "Redshift",
+      "titleJa": "Redshift",
+      "category": "aws",
+      "source": "local:aws/redshift.svg",
+      "paths": {
+        "svg": "./svg/aws/redshift.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "titleJa": "Athena",
+      "category": "aws",
+      "source": "local:aws/athena.svg",
+      "paths": {
+        "svg": "./svg/aws/athena.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "glue",
+      "name": "Glue",
+      "titleJa": "Glue",
+      "category": "aws",
+      "source": "local:aws/glue.svg",
+      "paths": {
+        "svg": "./svg/aws/glue.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "kinesis",
+      "name": "Kinesis",
+      "titleJa": "Kinesis",
+      "category": "aws",
+      "source": "local:aws/kinesis.svg",
+      "paths": {
+        "svg": "./svg/aws/kinesis.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "opensearch-service",
+      "name": "OpenSearch Svc",
+      "titleJa": "OpenSearch Svc",
+      "category": "aws",
+      "source": "local:aws/opensearch-service.svg",
+      "paths": {
+        "svg": "./svg/aws/opensearch-service.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "documentdb",
+      "name": "DocumentDB",
+      "titleJa": "DocumentDB",
+      "category": "aws",
+      "source": "local:aws/documentdb.svg",
+      "paths": {
+        "svg": "./svg/aws/documentdb.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "quicksight",
+      "name": "QuickSight",
+      "titleJa": "QuickSight",
+      "category": "aws",
+      "source": "local:aws/quicksight.svg",
+      "paths": {
+        "svg": "./svg/aws/quicksight.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloudtrail",
+      "name": "CloudTrail",
+      "titleJa": "CloudTrail",
+      "category": "aws",
+      "source": "local:aws/cloudtrail.svg",
+      "paths": {
+        "svg": "./svg/aws/cloudtrail.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "guardduty",
+      "name": "GuardDuty",
+      "titleJa": "GuardDuty",
+      "category": "aws",
+      "source": "local:aws/guardduty.svg",
+      "paths": {
+        "svg": "./svg/aws/guardduty.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "security-hub",
+      "name": "Security Hub",
+      "titleJa": "Security Hub",
+      "category": "aws",
+      "source": "local:aws/security-hub.svg",
+      "paths": {
+        "svg": "./svg/aws/security-hub.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "systems-manager",
+      "name": "Sys Manager",
+      "titleJa": "Sys Manager",
+      "category": "aws",
+      "source": "local:aws/systems-manager.svg",
+      "paths": {
+        "svg": "./svg/aws/systems-manager.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "titleJa": "Shield",
+      "category": "aws",
+      "source": "local:aws/shield.svg",
+      "paths": {
+        "svg": "./svg/aws/shield.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloudformation",
+      "name": "CloudFormation",
+      "titleJa": "CloudFormation",
+      "category": "aws",
+      "source": "local:aws/cloudformation.svg",
+      "paths": {
+        "svg": "./svg/aws/cloudformation.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "xray",
+      "name": "X-Ray",
+      "titleJa": "X-Ray",
+      "category": "aws",
+      "source": "local:aws/xray.svg",
+      "paths": {
+        "svg": "./svg/aws/xray.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "backup",
+      "name": "Backup",
+      "titleJa": "Backup",
+      "category": "aws",
+      "source": "local:aws/backup.svg",
+      "paths": {
+        "svg": "./svg/aws/backup.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "bedrock",
+      "name": "Bedrock",
+      "titleJa": "Bedrock",
+      "category": "aws",
+      "source": "local:aws/bedrock.svg",
+      "paths": {
+        "svg": "./svg/aws/bedrock.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "sagemaker",
+      "name": "SageMaker",
+      "titleJa": "SageMaker",
+      "category": "aws",
+      "source": "local:aws/sagemaker.svg",
+      "paths": {
+        "svg": "./svg/aws/sagemaker.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "alb",
+      "name": "ALB",
+      "titleJa": "ALB",
+      "category": "aws",
+      "source": "local:aws/alb.svg",
+      "paths": {
+        "svg": "./svg/aws/alb.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "nlb",
+      "name": "NLB",
+      "titleJa": "NLB",
+      "category": "aws",
+      "source": "local:aws/nlb.svg",
+      "paths": {
+        "svg": "./svg/aws/nlb.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "global-accelerator",
+      "name": "Global Accel",
+      "titleJa": "Global Accel",
+      "category": "aws",
+      "source": "local:aws/global-accelerator.svg",
+      "paths": {
+        "svg": "./svg/aws/global-accelerator.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "aws-vpn",
+      "name": "AWS VPN",
+      "titleJa": "AWS VPN",
+      "category": "aws",
+      "source": "local:aws/aws-vpn.svg",
+      "paths": {
+        "svg": "./svg/aws/aws-vpn.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "auto-scaling",
+      "name": "Auto Scaling",
+      "titleJa": "Auto Scaling",
+      "category": "aws",
+      "source": "local:aws/auto-scaling.svg",
+      "paths": {
+        "svg": "./svg/aws/auto-scaling.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "appsync",
+      "name": "AppSync",
+      "titleJa": "AppSync",
+      "category": "aws",
+      "source": "local:aws/appsync.svg",
+      "paths": {
+        "svg": "./svg/aws/appsync.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "elastic-beanstalk",
+      "name": "Beanstalk",
+      "titleJa": "Beanstalk",
+      "category": "aws",
+      "source": "local:aws/elastic-beanstalk.svg",
+      "paths": {
+        "svg": "./svg/aws/elastic-beanstalk.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "lightsail",
+      "name": "Lightsail",
+      "titleJa": "Lightsail",
+      "category": "aws",
+      "source": "local:aws/lightsail.svg",
+      "paths": {
+        "svg": "./svg/aws/lightsail.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "fsx",
+      "name": "FSx",
+      "titleJa": "FSx",
+      "category": "aws",
+      "source": "local:aws/fsx.svg",
+      "paths": {
+        "svg": "./svg/aws/fsx.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "s3-glacier",
+      "name": "S3 Glacier",
+      "titleJa": "S3 Glacier",
+      "category": "aws",
+      "source": "local:aws/s3-glacier.svg",
+      "paths": {
+        "svg": "./svg/aws/s3-glacier.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "transfer-family",
+      "name": "Transfer Fam",
+      "titleJa": "Transfer Fam",
+      "category": "aws",
+      "source": "local:aws/transfer-family.svg",
+      "paths": {
+        "svg": "./svg/aws/transfer-family.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "dms",
+      "name": "DMS",
+      "titleJa": "DMS",
+      "category": "aws",
+      "source": "local:aws/dms.svg",
+      "paths": {
+        "svg": "./svg/aws/dms.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "rds-proxy",
+      "name": "RDS Proxy",
+      "titleJa": "RDS Proxy",
+      "category": "aws",
+      "source": "local:aws/rds-proxy.svg",
+      "paths": {
+        "svg": "./svg/aws/rds-proxy.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "msk",
+      "name": "MSK",
+      "titleJa": "MSK",
+      "category": "aws",
+      "source": "local:aws/msk.svg",
+      "paths": {
+        "svg": "./svg/aws/msk.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "data-firehose",
+      "name": "Firehose",
+      "titleJa": "Firehose",
+      "category": "aws",
+      "source": "local:aws/data-firehose.svg",
+      "paths": {
+        "svg": "./svg/aws/data-firehose.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "emr",
+      "name": "EMR",
+      "titleJa": "EMR",
+      "category": "aws",
+      "source": "local:aws/emr.svg",
+      "paths": {
+        "svg": "./svg/aws/emr.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "titleJa": "Neptune",
+      "category": "aws",
+      "source": "local:aws/neptune.svg",
+      "paths": {
+        "svg": "./svg/aws/neptune.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "organizations",
+      "name": "Organizations",
+      "titleJa": "Organizations",
+      "category": "aws",
+      "source": "local:aws/organizations.svg",
+      "paths": {
+        "svg": "./svg/aws/organizations.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "identity-center",
+      "name": "Identity Ctr",
+      "titleJa": "Identity Ctr",
+      "category": "aws",
+      "source": "local:aws/identity-center.svg",
+      "paths": {
+        "svg": "./svg/aws/identity-center.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "aws-config",
+      "name": "AWS Config",
+      "titleJa": "AWS Config",
+      "category": "aws",
+      "source": "local:aws/aws-config.svg",
+      "paths": {
+        "svg": "./svg/aws/aws-config.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "inspector",
+      "name": "Inspector",
+      "titleJa": "Inspector",
+      "category": "aws",
+      "source": "local:aws/inspector.svg",
+      "paths": {
+        "svg": "./svg/aws/inspector.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "codedeploy",
+      "name": "CodeDeploy",
+      "titleJa": "CodeDeploy",
+      "category": "aws",
+      "source": "local:aws/codedeploy.svg",
+      "paths": {
+        "svg": "./svg/aws/codedeploy.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "codeartifact",
+      "name": "CodeArtifact",
+      "titleJa": "CodeArtifact",
+      "category": "aws",
+      "source": "local:aws/codeartifact.svg",
+      "paths": {
+        "svg": "./svg/aws/codeartifact.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "aws-cdk",
+      "name": "AWS CDK",
+      "titleJa": "AWS CDK",
+      "category": "aws",
+      "source": "local:aws/aws-cdk.svg",
+      "paths": {
+        "svg": "./svg/aws/aws-cdk.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "network-firewall",
+      "name": "Net Firewall",
+      "titleJa": "Net Firewall",
+      "category": "aws",
+      "source": "local:aws/network-firewall.svg",
+      "paths": {
+        "svg": "./svg/aws/network-firewall.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "macie",
+      "name": "Macie",
+      "titleJa": "Macie",
+      "category": "aws",
+      "source": "local:aws/macie.svg",
+      "paths": {
+        "svg": "./svg/aws/macie.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "rekognition",
+      "name": "Rekognition",
+      "titleJa": "Rekognition",
+      "category": "aws",
+      "source": "local:aws/rekognition.svg",
+      "paths": {
+        "svg": "./svg/aws/rekognition.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "workspaces",
+      "name": "WorkSpaces",
+      "titleJa": "WorkSpaces",
+      "category": "aws",
+      "source": "local:aws/workspaces.svg",
+      "paths": {
+        "svg": "./svg/aws/workspaces.svg",
+        "library": "./excalidraw/aws.excalidrawlib"
+      }
+    },
+    {
+      "id": "compute-engine",
+      "name": "Compute Engine",
+      "titleJa": "Compute Engine",
+      "category": "gcp",
+      "source": "local:gcp/compute-engine.svg",
+      "paths": {
+        "svg": "./svg/gcp/compute-engine.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-run",
+      "name": "Cloud Run",
+      "titleJa": "Cloud Run",
+      "category": "gcp",
+      "source": "local:gcp/cloud-run.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-run.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "gke",
+      "name": "GKE",
+      "titleJa": "GKE",
+      "category": "gcp",
+      "source": "local:gcp/gke.svg",
+      "paths": {
+        "svg": "./svg/gcp/gke.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-functions",
+      "name": "Cloud Functions",
+      "titleJa": "Cloud Functions",
+      "category": "gcp",
+      "source": "local:gcp/cloud-functions.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-functions.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "app-engine",
+      "name": "App Engine",
+      "titleJa": "App Engine",
+      "category": "gcp",
+      "source": "local:gcp/app-engine.svg",
+      "paths": {
+        "svg": "./svg/gcp/app-engine.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-storage",
+      "name": "Cloud Storage",
+      "titleJa": "Cloud Storage",
+      "category": "gcp",
+      "source": "local:gcp/cloud-storage.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-storage.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-sql",
+      "name": "Cloud SQL",
+      "titleJa": "Cloud SQL",
+      "category": "gcp",
+      "source": "local:gcp/cloud-sql.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-sql.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "firestore",
+      "name": "Firestore",
+      "titleJa": "Firestore",
+      "category": "gcp",
+      "source": "local:gcp/firestore.svg",
+      "paths": {
+        "svg": "./svg/gcp/firestore.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "spanner",
+      "name": "Spanner",
+      "titleJa": "Spanner",
+      "category": "gcp",
+      "source": "local:gcp/spanner.svg",
+      "paths": {
+        "svg": "./svg/gcp/spanner.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "memorystore",
+      "name": "Memorystore",
+      "titleJa": "Memorystore",
+      "category": "gcp",
+      "source": "local:gcp/memorystore.svg",
+      "paths": {
+        "svg": "./svg/gcp/memorystore.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "bigquery",
+      "name": "BigQuery",
+      "titleJa": "BigQuery",
+      "category": "gcp",
+      "source": "local:gcp/bigquery.svg",
+      "paths": {
+        "svg": "./svg/gcp/bigquery.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-load-balancing",
+      "name": "Load Balancing",
+      "titleJa": "Load Balancing",
+      "category": "gcp",
+      "source": "local:gcp/cloud-load-balancing.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-load-balancing.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-cdn",
+      "name": "Cloud CDN",
+      "titleJa": "Cloud CDN",
+      "category": "gcp",
+      "source": "local:gcp/cloud-cdn.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-cdn.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-dns",
+      "name": "Cloud DNS",
+      "titleJa": "Cloud DNS",
+      "category": "gcp",
+      "source": "local:gcp/cloud-dns.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-dns.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-armor",
+      "name": "Cloud Armor",
+      "titleJa": "Cloud Armor",
+      "category": "gcp",
+      "source": "local:gcp/cloud-armor.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-armor.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "vpc-network",
+      "name": "VPC Network",
+      "titleJa": "VPC Network",
+      "category": "gcp",
+      "source": "local:gcp/vpc-network.svg",
+      "paths": {
+        "svg": "./svg/gcp/vpc-network.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "pubsub",
+      "name": "Pub/Sub",
+      "titleJa": "Pub/Sub",
+      "category": "gcp",
+      "source": "local:gcp/pubsub.svg",
+      "paths": {
+        "svg": "./svg/gcp/pubsub.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-build",
+      "name": "Cloud Build",
+      "titleJa": "Cloud Build",
+      "category": "gcp",
+      "source": "local:gcp/cloud-build.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-build.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "secret-manager",
+      "name": "Secret Manager",
+      "titleJa": "Secret Manager",
+      "category": "gcp",
+      "source": "local:gcp/secret-manager.svg",
+      "paths": {
+        "svg": "./svg/gcp/secret-manager.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-logging",
+      "name": "Cloud Logging",
+      "titleJa": "Cloud Logging",
+      "category": "gcp",
+      "source": "local:gcp/cloud-logging.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-logging.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-monitoring",
+      "name": "Cloud Monitoring",
+      "titleJa": "Cloud Monitoring",
+      "category": "gcp",
+      "source": "local:gcp/cloud-monitoring.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-monitoring.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "cloud-iam",
+      "name": "Cloud IAM",
+      "titleJa": "Cloud IAM",
+      "category": "gcp",
+      "source": "local:gcp/cloud-iam.svg",
+      "paths": {
+        "svg": "./svg/gcp/cloud-iam.svg",
+        "library": "./excalidraw/gcp.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-vms",
+      "name": "Azure VMs",
+      "titleJa": "Azure VMs",
+      "category": "azure",
+      "source": "local:azure/azure-vms.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-vms.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "app-service",
+      "name": "App Service",
+      "titleJa": "App Service",
+      "category": "azure",
+      "source": "local:azure/app-service.svg",
+      "paths": {
+        "svg": "./svg/azure/app-service.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-functions",
+      "name": "Azure Functions",
+      "titleJa": "Azure Functions",
+      "category": "azure",
+      "source": "local:azure/azure-functions.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-functions.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "aks",
+      "name": "AKS",
+      "titleJa": "AKS",
+      "category": "azure",
+      "source": "local:azure/aks.svg",
+      "paths": {
+        "svg": "./svg/azure/aks.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "container-apps",
+      "name": "Container Apps",
+      "titleJa": "Container Apps",
+      "category": "azure",
+      "source": "local:azure/container-apps.svg",
+      "paths": {
+        "svg": "./svg/azure/container-apps.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "blob-storage",
+      "name": "Blob Storage",
+      "titleJa": "Blob Storage",
+      "category": "azure",
+      "source": "local:azure/blob-storage.svg",
+      "paths": {
+        "svg": "./svg/azure/blob-storage.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-sql",
+      "name": "Azure SQL",
+      "titleJa": "Azure SQL",
+      "category": "azure",
+      "source": "local:azure/azure-sql.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-sql.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "cosmos-db",
+      "name": "Cosmos DB",
+      "titleJa": "Cosmos DB",
+      "category": "azure",
+      "source": "local:azure/cosmos-db.svg",
+      "paths": {
+        "svg": "./svg/azure/cosmos-db.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-cache",
+      "name": "Azure Cache",
+      "titleJa": "Azure Cache",
+      "category": "azure",
+      "source": "local:azure/azure-cache.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-cache.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "virtual-network",
+      "name": "Virtual Network",
+      "titleJa": "Virtual Network",
+      "category": "azure",
+      "source": "local:azure/virtual-network.svg",
+      "paths": {
+        "svg": "./svg/azure/virtual-network.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "app-gateway",
+      "name": "App Gateway",
+      "titleJa": "App Gateway",
+      "category": "azure",
+      "source": "local:azure/app-gateway.svg",
+      "paths": {
+        "svg": "./svg/azure/app-gateway.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "front-door",
+      "name": "Front Door",
+      "titleJa": "Front Door",
+      "category": "azure",
+      "source": "local:azure/front-door.svg",
+      "paths": {
+        "svg": "./svg/azure/front-door.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-dns",
+      "name": "Azure DNS",
+      "titleJa": "Azure DNS",
+      "category": "azure",
+      "source": "local:azure/azure-dns.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-dns.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "service-bus",
+      "name": "Service Bus",
+      "titleJa": "Service Bus",
+      "category": "azure",
+      "source": "local:azure/service-bus.svg",
+      "paths": {
+        "svg": "./svg/azure/service-bus.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "event-hubs",
+      "name": "Event Hubs",
+      "titleJa": "Event Hubs",
+      "category": "azure",
+      "source": "local:azure/event-hubs.svg",
+      "paths": {
+        "svg": "./svg/azure/event-hubs.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "entra-id",
+      "name": "Entra ID",
+      "titleJa": "Entra ID",
+      "category": "azure",
+      "source": "local:azure/entra-id.svg",
+      "paths": {
+        "svg": "./svg/azure/entra-id.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "key-vault",
+      "name": "Key Vault",
+      "titleJa": "Key Vault",
+      "category": "azure",
+      "source": "local:azure/key-vault.svg",
+      "paths": {
+        "svg": "./svg/azure/key-vault.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-monitor",
+      "name": "Azure Monitor",
+      "titleJa": "Azure Monitor",
+      "category": "azure",
+      "source": "local:azure/azure-monitor.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-monitor.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "log-analytics",
+      "name": "Log Analytics",
+      "titleJa": "Log Analytics",
+      "category": "azure",
+      "source": "local:azure/log-analytics.svg",
+      "paths": {
+        "svg": "./svg/azure/log-analytics.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-devops",
+      "name": "Azure DevOps",
+      "titleJa": "Azure DevOps",
+      "category": "azure",
+      "source": "local:azure/azure-devops.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-devops.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "container-reg",
+      "name": "Container Reg",
+      "titleJa": "Container Reg",
+      "category": "azure",
+      "source": "local:azure/container-reg.svg",
+      "paths": {
+        "svg": "./svg/azure/container-reg.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "azure-openai",
+      "name": "Azure OpenAI",
+      "titleJa": "Azure OpenAI",
+      "category": "azure",
+      "source": "local:azure/azure-openai.svg",
+      "paths": {
+        "svg": "./svg/azure/azure-openai.svg",
+        "library": "./excalidraw/azure.excalidrawlib"
+      }
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "titleJa": "Ubuntu",
+      "category": "os",
+      "source": "simple-icons:ubuntu",
+      "paths": {
+        "svg": "./svg/os/ubuntu.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "debian",
+      "name": "Debian",
+      "titleJa": "Debian",
+      "category": "os",
+      "source": "simple-icons:debian",
+      "paths": {
+        "svg": "./svg/os/debian.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "redhat",
+      "name": "Red Hat",
+      "titleJa": "Red Hat",
+      "category": "os",
+      "source": "simple-icons:redhat",
+      "paths": {
+        "svg": "./svg/os/redhat.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "centos",
+      "name": "CentOS",
+      "titleJa": "CentOS",
+      "category": "os",
+      "source": "simple-icons:centos",
+      "paths": {
+        "svg": "./svg/os/centos.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "rocky-linux",
+      "name": "Rocky Linux",
+      "titleJa": "Rocky Linux",
+      "category": "os",
+      "source": "simple-icons:rockylinux",
+      "paths": {
+        "svg": "./svg/os/rocky-linux.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "almalinux",
+      "name": "AlmaLinux",
+      "titleJa": "AlmaLinux",
+      "category": "os",
+      "source": "simple-icons:almalinux",
+      "paths": {
+        "svg": "./svg/os/almalinux.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "titleJa": "Fedora",
+      "category": "os",
+      "source": "simple-icons:fedora",
+      "paths": {
+        "svg": "./svg/os/fedora.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "alpine-linux",
+      "name": "Alpine Linux",
+      "titleJa": "Alpine Linux",
+      "category": "os",
+      "source": "simple-icons:alpinelinux",
+      "paths": {
+        "svg": "./svg/os/alpine-linux.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "arch-linux",
+      "name": "Arch Linux",
+      "titleJa": "Arch Linux",
+      "category": "os",
+      "source": "simple-icons:archlinux",
+      "paths": {
+        "svg": "./svg/os/arch-linux.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "opensuse",
+      "name": "openSUSE",
+      "titleJa": "openSUSE",
+      "category": "os",
+      "source": "simple-icons:opensuse",
+      "paths": {
+        "svg": "./svg/os/opensuse.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "suse",
+      "name": "SUSE",
+      "titleJa": "SUSE",
+      "category": "os",
+      "source": "simple-icons:suse",
+      "paths": {
+        "svg": "./svg/os/suse.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "linux-mint",
+      "name": "Linux Mint",
+      "titleJa": "Linux Mint",
+      "category": "os",
+      "source": "simple-icons:linuxmint",
+      "paths": {
+        "svg": "./svg/os/linux-mint.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "nixos",
+      "name": "NixOS",
+      "titleJa": "NixOS",
+      "category": "os",
+      "source": "simple-icons:nixos",
+      "paths": {
+        "svg": "./svg/os/nixos.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "kali-linux",
+      "name": "Kali Linux",
+      "titleJa": "Kali Linux",
+      "category": "os",
+      "source": "simple-icons:kalilinux",
+      "paths": {
+        "svg": "./svg/os/kali-linux.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "freebsd",
+      "name": "FreeBSD",
+      "titleJa": "FreeBSD",
+      "category": "os",
+      "source": "simple-icons:freebsd",
+      "paths": {
+        "svg": "./svg/os/freebsd.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "titleJa": "macOS",
+      "category": "os",
+      "source": "simple-icons:macos",
+      "paths": {
+        "svg": "./svg/os/macos.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "titleJa": "Android",
+      "category": "os",
+      "source": "simple-icons:android",
+      "paths": {
+        "svg": "./svg/os/android.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "ios",
+      "name": "iOS",
+      "titleJa": "iOS",
+      "category": "os",
+      "source": "simple-icons:ios",
+      "paths": {
+        "svg": "./svg/os/ios.svg",
+        "library": "./excalidraw/os.excalidrawlib"
+      }
+    },
+    {
+      "id": "auth0",
+      "name": "Auth0",
+      "titleJa": "Auth0",
+      "category": "saas-tools",
+      "source": "local:saas-tools/auth0.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/auth0.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "titleJa": "Okta",
+      "category": "saas-tools",
+      "source": "local:saas-tools/okta.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/okta.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "titleJa": "Stripe",
+      "category": "saas-tools",
+      "source": "local:saas-tools/stripe.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/stripe.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "titleJa": "Twilio",
+      "category": "saas-tools",
+      "source": "local:saas-tools/twilio.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/twilio.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "resend",
+      "name": "Resend",
+      "titleJa": "Resend",
+      "category": "saas-tools",
+      "source": "local:saas-tools/resend.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/resend.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog",
+      "titleJa": "Datadog",
+      "category": "saas-tools",
+      "source": "local:saas-tools/datadog.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/datadog.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "titleJa": "Sentry",
+      "category": "saas-tools",
+      "source": "local:saas-tools/sentry.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/sentry.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "newrelic",
+      "name": "New Relic",
+      "titleJa": "New Relic",
+      "category": "saas-tools",
+      "source": "local:saas-tools/newrelic.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/newrelic.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "pagerduty",
+      "name": "PagerDuty",
+      "titleJa": "PagerDuty",
+      "category": "saas-tools",
+      "source": "local:saas-tools/pagerduty.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/pagerduty.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "titleJa": "GitHub",
+      "category": "saas-tools",
+      "source": "simple-icons:github",
+      "paths": {
+        "svg": "./svg/saas-tools/github.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "titleJa": "Slack",
+      "category": "saas-tools",
+      "source": "local:saas-tools/slack.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/slack.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "titleJa": "Discord",
+      "category": "saas-tools",
+      "source": "local:saas-tools/discord.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/discord.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "titleJa": "Figma",
+      "category": "saas-tools",
+      "source": "local:saas-tools/figma.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/figma.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "titleJa": "Notion",
+      "category": "saas-tools",
+      "source": "local:saas-tools/notion.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/notion.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "titleJa": "Linear",
+      "category": "saas-tools",
+      "source": "local:saas-tools/linear.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/linear.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "titleJa": "Jira",
+      "category": "saas-tools",
+      "source": "local:saas-tools/jira.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/jira.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "titleJa": "Postman",
+      "category": "saas-tools",
+      "source": "local:saas-tools/postman.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/postman.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "swagger",
+      "name": "Swagger",
+      "titleJa": "Swagger",
+      "category": "saas-tools",
+      "source": "local:saas-tools/swagger.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/swagger.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "algolia",
+      "name": "Algolia",
+      "titleJa": "Algolia",
+      "category": "saas-tools",
+      "source": "local:saas-tools/algolia.svg",
+      "paths": {
+        "svg": "./svg/saas-tools/algolia.svg",
+        "library": "./excalidraw/saas-tools.excalidrawlib"
+      }
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "titleJa": "Hugging Face",
+      "category": "ai-ml",
+      "source": "simple-icons:huggingface",
+      "paths": {
+        "svg": "./svg/ai-ml/huggingface.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "titleJa": "LangChain",
+      "category": "ai-ml",
+      "source": "simple-icons:langchain",
+      "paths": {
+        "svg": "./svg/ai-ml/langchain.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "titleJa": "Ollama",
+      "category": "ai-ml",
+      "source": "simple-icons:ollama",
+      "paths": {
+        "svg": "./svg/ai-ml/ollama.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "titleJa": "MCP",
+      "category": "ai-ml",
+      "source": "simple-icons:modelcontextprotocol",
+      "paths": {
+        "svg": "./svg/ai-ml/mcp.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "onnx",
+      "name": "ONNX",
+      "titleJa": "ONNX",
+      "category": "ai-ml",
+      "source": "simple-icons:onnx",
+      "paths": {
+        "svg": "./svg/ai-ml/onnx.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "gradio",
+      "name": "Gradio",
+      "titleJa": "Gradio",
+      "category": "ai-ml",
+      "source": "simple-icons:gradio",
+      "paths": {
+        "svg": "./svg/ai-ml/gradio.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "streamlit",
+      "name": "Streamlit",
+      "titleJa": "Streamlit",
+      "category": "ai-ml",
+      "source": "simple-icons:streamlit",
+      "paths": {
+        "svg": "./svg/ai-ml/streamlit.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "titleJa": "vLLM",
+      "category": "ai-ml",
+      "source": "simple-icons:vllm",
+      "paths": {
+        "svg": "./svg/ai-ml/vllm.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "titleJa": "PyTorch",
+      "category": "ai-ml",
+      "source": "simple-icons:pytorch",
+      "paths": {
+        "svg": "./svg/ai-ml/pytorch.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "tensorflow",
+      "name": "TensorFlow",
+      "titleJa": "TensorFlow",
+      "category": "ai-ml",
+      "source": "simple-icons:tensorflow",
+      "paths": {
+        "svg": "./svg/ai-ml/tensorflow.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "keras",
+      "name": "Keras",
+      "titleJa": "Keras",
+      "category": "ai-ml",
+      "source": "local:ai-ml/keras.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/keras.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "scikit-learn",
+      "name": "scikit-learn",
+      "titleJa": "scikit-learn",
+      "category": "ai-ml",
+      "source": "simple-icons:scikitlearn",
+      "paths": {
+        "svg": "./svg/ai-ml/scikit-learn.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "titleJa": "OpenCV",
+      "category": "ai-ml",
+      "source": "simple-icons:opencv",
+      "paths": {
+        "svg": "./svg/ai-ml/opencv.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "jupyter",
+      "name": "Jupyter",
+      "titleJa": "Jupyter",
+      "category": "ai-ml",
+      "source": "simple-icons:jupyter",
+      "paths": {
+        "svg": "./svg/ai-ml/jupyter.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "titleJa": "NumPy",
+      "category": "ai-ml",
+      "source": "simple-icons:numpy",
+      "paths": {
+        "svg": "./svg/ai-ml/numpy.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "titleJa": "pandas",
+      "category": "ai-ml",
+      "source": "simple-icons:pandas",
+      "paths": {
+        "svg": "./svg/ai-ml/pandas.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "scipy",
+      "name": "SciPy",
+      "titleJa": "SciPy",
+      "category": "ai-ml",
+      "source": "simple-icons:scipy",
+      "paths": {
+        "svg": "./svg/ai-ml/scipy.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "polars",
+      "name": "Polars",
+      "titleJa": "Polars",
+      "category": "ai-ml",
+      "source": "simple-icons:polars",
+      "paths": {
+        "svg": "./svg/ai-ml/polars.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "kaggle",
+      "name": "Kaggle",
+      "titleJa": "Kaggle",
+      "category": "ai-ml",
+      "source": "simple-icons:kaggle",
+      "paths": {
+        "svg": "./svg/ai-ml/kaggle.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "mlflow",
+      "name": "MLflow",
+      "titleJa": "MLflow",
+      "category": "ai-ml",
+      "source": "simple-icons:mlflow",
+      "paths": {
+        "svg": "./svg/ai-ml/mlflow.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "ray",
+      "name": "Ray",
+      "titleJa": "Ray",
+      "category": "ai-ml",
+      "source": "simple-icons:ray",
+      "paths": {
+        "svg": "./svg/ai-ml/ray.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "weights-and-biases",
+      "name": "Weights & Biases",
+      "titleJa": "Weights & Biases",
+      "category": "ai-ml",
+      "source": "simple-icons:weightsandbiases",
+      "paths": {
+        "svg": "./svg/ai-ml/weights-and-biases.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "dvc",
+      "name": "DVC",
+      "titleJa": "DVC",
+      "category": "ai-ml",
+      "source": "simple-icons:dvc",
+      "paths": {
+        "svg": "./svg/ai-ml/dvc.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "bentoml",
+      "name": "BentoML",
+      "titleJa": "BentoML",
+      "category": "ai-ml",
+      "source": "simple-icons:bentoml",
+      "paths": {
+        "svg": "./svg/ai-ml/bentoml.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "titleJa": "OpenAI",
+      "category": "ai-ml",
+      "source": "local:ai-ml/openai.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/openai.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "titleJa": "Claude",
+      "category": "ai-ml",
+      "source": "local:ai-ml/claude.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/claude.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "titleJa": "Gemini",
+      "category": "ai-ml",
+      "source": "local:ai-ml/gemini.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/gemini.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "titleJa": "Cursor",
+      "category": "ai-ml",
+      "source": "local:ai-ml/cursor.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/cursor.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "titleJa": "Grok",
+      "category": "ai-ml",
+      "source": "local:ai-ml/grok.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/grok.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "titleJa": "GitHub Copilot",
+      "category": "ai-ml",
+      "source": "simple-icons:githubcopilot",
+      "paths": {
+        "svg": "./svg/ai-ml/github-copilot.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "titleJa": "Perplexity",
+      "category": "ai-ml",
+      "source": "local:ai-ml/perplexity.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/perplexity.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "titleJa": "Mistral AI",
+      "category": "ai-ml",
+      "source": "local:ai-ml/mistral.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/mistral.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "titleJa": "DeepSeek",
+      "category": "ai-ml",
+      "source": "local:ai-ml/deepseek.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/deepseek.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "titleJa": "Cohere",
+      "category": "ai-ml",
+      "source": "local:ai-ml/cohere.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/cohere.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "titleJa": "Dify",
+      "category": "ai-ml",
+      "source": "local:ai-ml/dify.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/dify.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "titleJa": "Windsurf",
+      "category": "ai-ml",
+      "source": "local:ai-ml/windsurf.svg",
+      "paths": {
+        "svg": "./svg/ai-ml/windsurf.svg",
+        "library": "./excalidraw/ai-ml.excalidrawlib"
+      }
+    },
+    {
+      "id": "aws-cloud",
+      "name": "AWS Cloud",
+      "titleJa": "AWS Cloud",
+      "category": "containers",
+      "source": "local:svgs/containers/aws-cloud.svg",
+      "paths": {
+        "svg": "./svg/containers/aws-cloud.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "aws-region",
+      "name": "Region",
+      "titleJa": "リージョン",
+      "category": "containers",
+      "source": "local:svgs/containers/aws-region.svg",
+      "paths": {
+        "svg": "./svg/containers/aws-region.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "vpc",
+      "name": "VPC",
+      "titleJa": "VPC",
+      "category": "containers",
+      "source": "local:svgs/containers/vpc.svg",
+      "paths": {
+        "svg": "./svg/containers/vpc.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "availability-zone",
+      "name": "Availability Zone",
+      "titleJa": "アベイラビリティゾーン",
+      "category": "containers",
+      "source": "local:svgs/containers/availability-zone.svg",
+      "paths": {
+        "svg": "./svg/containers/availability-zone.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "public-subnet",
+      "name": "Public Subnet",
+      "titleJa": "パブリックサブネット",
+      "category": "containers",
+      "source": "local:svgs/containers/public-subnet.svg",
+      "paths": {
+        "svg": "./svg/containers/public-subnet.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "private-subnet",
+      "name": "Private Subnet",
+      "titleJa": "プライベートサブネット",
+      "category": "containers",
+      "source": "local:svgs/containers/private-subnet.svg",
+      "paths": {
+        "svg": "./svg/containers/private-subnet.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "auto-scaling-group",
+      "name": "Auto Scaling Group",
+      "titleJa": "Auto Scaling グループ",
+      "category": "containers",
+      "source": "local:svgs/containers/auto-scaling-group.svg",
+      "paths": {
+        "svg": "./svg/containers/auto-scaling-group.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "security-group",
+      "name": "Security Group",
+      "titleJa": "セキュリティグループ",
+      "category": "containers",
+      "source": "local:svgs/containers/security-group.svg",
+      "paths": {
+        "svg": "./svg/containers/security-group.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "on-premises",
+      "name": "On-Premises / Data Center",
+      "titleJa": "オンプレミス / データセンター",
+      "category": "containers",
+      "source": "local:svgs/containers/on-premises.svg",
+      "paths": {
+        "svg": "./svg/containers/on-premises.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "server-host",
+      "name": "Server / Host",
+      "titleJa": "サーバー / ホスト",
+      "category": "containers",
+      "source": "local:svgs/containers/server-host.svg",
+      "paths": {
+        "svg": "./svg/containers/server-host.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "k8s-cluster",
+      "name": "Kubernetes Cluster",
+      "titleJa": "Kubernetes クラスタ",
+      "category": "containers",
+      "source": "local:svgs/containers/k8s-cluster.svg",
+      "paths": {
+        "svg": "./svg/containers/k8s-cluster.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "k8s-namespace",
+      "name": "Namespace",
+      "titleJa": "Namespace",
+      "category": "containers",
+      "source": "local:svgs/containers/k8s-namespace.svg",
+      "paths": {
+        "svg": "./svg/containers/k8s-namespace.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "generic-cloud",
+      "name": "Cloud",
+      "titleJa": "クラウド",
+      "category": "containers",
+      "source": "local:svgs/containers/generic-cloud.svg",
+      "paths": {
+        "svg": "./svg/containers/generic-cloud.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    },
+    {
+      "id": "corporate-network",
+      "name": "Corporate Network / DMZ",
+      "titleJa": "コーポレートネットワーク / DMZ",
+      "category": "containers",
+      "source": "local:svgs/containers/corporate-network.svg",
+      "paths": {
+        "svg": "./svg/containers/corporate-network.svg",
+        "library": "./excalidraw/containers.excalidrawlib"
+      }
+    }
+  ],
+  "previews": [
+    "./previews/general.svg",
+    "./previews/general.png",
+    "./previews/languages.svg",
+    "./previews/languages.png",
+    "./previews/web-middleware.svg",
+    "./previews/web-middleware.png",
+    "./previews/databases.svg",
+    "./previews/databases.png",
+    "./previews/devops-infra.svg",
+    "./previews/devops-infra.png",
+    "./previews/cloud.svg",
+    "./previews/cloud.png",
+    "./previews/aws.svg",
+    "./previews/aws.png",
+    "./previews/gcp.svg",
+    "./previews/gcp.png",
+    "./previews/azure.svg",
+    "./previews/azure.png",
+    "./previews/os.svg",
+    "./previews/os.png",
+    "./previews/saas-tools.svg",
+    "./previews/saas-tools.png",
+    "./previews/ai-ml.svg",
+    "./previews/ai-ml.png",
+    "./previews/containers.svg",
+    "./previews/containers.png",
+    "./previews/all.svg",
+    "./previews/all.png"
+  ]
+}
